@@ -537,7 +537,7 @@ I am Houcheng Chen, currently conducting robotics research and engineering at th
         "遮挡预测",
         "抓取方向与观察位联合优化"
       ],
-      "codeUrl": "",
+      "codeUrl": "https://github.com/chenhoucheng/cart235-active-observer",
       "videoUrl": "./assets/project-1/grasp-simulation.mp4",
       "paperUrl": "https://arxiv.org/html/2611.30658v1",
       "gallery": [
@@ -579,7 +579,7 @@ I am Houcheng Chen, currently conducting robotics research and engineering at th
         "Agentic Workflow",
         "安全互锁"
       ],
-      "codeUrl": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+      "codeUrl": "https://github.com/chenhoucheng/piper-vision-sim2real",
       "videoUrl": "",
       "paperUrl": "",
       "gallery": [
@@ -677,6 +677,12 @@ I am Houcheng Chen, currently conducting robotics research and engineering at th
             let updated = false;
             for (const currentProject of DEFAULT_SITE_DATA.projects) {
               const savedProject = parsed.projects.find(project => project.id === currentProject.id);
+              // Refresh legacy code links while retaining other locally edited fields.
+              if (savedProject && currentProject.codeUrl && (!savedProject.codeUrl ||
+                  (currentProject.id === 'proj-2' && savedProject.codeUrl === 'https://github.com/google-deepmind/robotics-antigravity-plugin'))) {
+                savedProject.codeUrl = currentProject.codeUrl;
+                updated = true;
+              }
               if (savedProject && currentProject.revision && savedProject.revision !== currentProject.revision) {
                 Object.assign(savedProject, deepClone(currentProject), {
                   codeUrl: currentProject.codeUrl || savedProject.codeUrl || ''
