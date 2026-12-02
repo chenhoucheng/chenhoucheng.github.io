@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>陈厚丞 | Robotics Portfolio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" crossorigin="anonymous"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', '"PingFang SC"', '"Microsoft YaHei"', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .tech-grid {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .dark .tech-grid {
+      background-image:
+        linear-gradient(to right, rgba(56, 189, 248, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.08) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .project-cover-contain {
+      object-fit: contain;
+      background: #0f172a;
+    }
+    .project-cover-badge-bottom {
+      bottom: 0.75rem;
+    }
+    .drawer-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .drawer-scroll::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.4);
+      border-radius: 999px;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.top-0{top:0px}.-left-\[31px\]{left:-31px}.left-3{left:0.75rem}.top-1\.5{top:0.375rem}.top-3{top:0.75rem}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.z-\[60\]{z-index:60}.mx-auto{margin-left:auto;margin-right:auto}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-8{margin-bottom:2rem}.ml-0{margin-left:0px}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-10{margin-top:2.5rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-7{margin-top:1.75rem}.mb-2\.5{margin-bottom:0.625rem}.mt-0\.5{margin-top:0.125rem}.mt-auto{margin-top:auto}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-video{aspect-ratio:16 / 9}.h-10{height:2.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-24{height:6rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-8{height:2rem}.h-full{height:100%}.h-3{height:0.75rem}.max-h-\[90vh\]{max-height:90vh}.w-10{width:2.5rem}.w-2{width:0.5rem}.w-24{width:6rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-8{width:2rem}.w-full{width:100%}.w-3{width:0.75rem}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-2{--tw-translate-y:0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-col-reverse{flex-direction:column-reverse}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-0\.5{gap:0.125rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.scroll-smooth{scroll-behavior:smooth}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l{border-left-width:1px}.border-l-2{border-left-width:2px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-sky-200\/80{border-color:rgb(186 230 253 / 0.8)}.border-sky-600{--tw-border-opacity:1;border-color:rgb(2 132 199 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/70{border-color:rgb(226 232 240 / 0.7)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255 / var(--tw-border-opacity, 1))}.border-emerald-200\/70{border-color:rgb(167 243 208 / 0.7)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200\/90{border-color:rgb(226 232 240 / 0.9)}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-950\/50{background-color:rgb(2 6 23 / 0.5)}.bg-slate-950\/60{background-color:rgb(2 6 23 / 0.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/60{background-color:rgb(255 255 255 / 0.6)}.bg-white\/70{background-color:rgb(255 255 255 / 0.7)}.bg-white\/85{background-color:rgb(255 255 255 / 0.85)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-sky-100{--tw-gradient-from:#e0f2fe var(--tw-gradient-from-position);--tw-gradient-to:rgb(224 242 254 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-slate-100{--tw-gradient-to:#f1f5f9 var(--tw-gradient-to-position)}.fill-emerald-500\/15{fill:rgb(16 185 129 / 0.15)}.fill-sky-500\/10{fill:rgb(14 165 233 / 0.1)}.fill-sky-500\/15{fill:rgb(14 165 233 / 0.15)}.fill-sky-500\/30{fill:rgb(14 165 233 / 0.3)}.fill-slate-100{fill:#f1f5f9}.fill-slate-400{fill:#94a3b8}.fill-white{fill:#fff}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-2\.5{padding:0.625rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-14{padding-top:3.5rem;padding-bottom:3.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.pl-6{padding-left:1.5rem}.pr-4{padding-right:1rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-sans{font-family:Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-emerald-500{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-sky-500\/20{color:rgb(14 165 233 / 0.2)}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-slate-50{--tw-ring-opacity:1;--tw-ring-color:rgb(248 250 252 / var(--tw-ring-opacity, 1))}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.selection\:bg-sky-500\/20 *::selection{background-color:rgb(14 165 233 / 0.2)}.selection\:text-sky-600 *::selection{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.selection\:bg-sky-500\/20::selection{background-color:rgb(14 165 233 / 0.2)}.selection\:text-sky-600::selection{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.hover\:border-sky-500:hover{--tw-border-opacity:1;border-color:rgb(14 165 233 / var(--tw-border-opacity, 1))}.hover\:border-sky-400:hover{--tw-border-opacity:1;border-color:rgb(56 189 248 / var(--tw-border-opacity, 1))}.hover\:border-sky-400\/80:hover{border-color:rgb(56 189 248 / 0.8)}.hover\:bg-sky-700:hover{--tw-bg-opacity:1;background-color:rgb(3 105 161 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:text-sky-600:hover{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.hover\:text-slate-800:hover{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.group:hover .group-hover\:text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.dark\:border-sky-800\/70:is(.dark *){border-color:rgb(7 89 133 / 0.7)}.dark\:border-slate-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.dark\:border-slate-700\/60:is(.dark *){border-color:rgb(51 65 85 / 0.6)}.dark\:border-slate-800:is(.dark *){--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.dark\:border-slate-800\/80:is(.dark *){border-color:rgb(30 41 59 / 0.8)}.dark\:border-emerald-800\/60:is(.dark *){border-color:rgb(6 95 70 / 0.6)}.dark\:border-slate-700\/70:is(.dark *){border-color:rgb(51 65 85 / 0.7)}.dark\:bg-slate-950:is(.dark *){--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.dark\:bg-sky-500:is(.dark *){--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.dark\:bg-sky-900\/60:is(.dark *){background-color:rgb(12 74 110 / 0.6)}.dark\:bg-sky-950\/60:is(.dark *){background-color:rgb(8 47 73 / 0.6)}.dark\:bg-slate-800\/60:is(.dark *){background-color:rgb(30 41 59 / 0.6)}.dark\:bg-slate-900:is(.dark *){--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.dark\:bg-slate-900\/30:is(.dark *){background-color:rgb(15 23 42 / 0.3)}.dark\:bg-slate-900\/40:is(.dark *){background-color:rgb(15 23 42 / 0.4)}.dark\:bg-slate-900\/95:is(.dark *){background-color:rgb(15 23 42 / 0.95)}.dark\:bg-slate-950\/60:is(.dark *){background-color:rgb(2 6 23 / 0.6)}.dark\:bg-slate-950\/85:is(.dark *){background-color:rgb(2 6 23 / 0.85)}.dark\:bg-white:is(.dark *){--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.dark\:bg-emerald-950\/50:is(.dark *){background-color:rgb(2 44 34 / 0.5)}.dark\:bg-slate-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.dark\:bg-slate-900\/75:is(.dark *){background-color:rgb(15 23 42 / 0.75)}.dark\:from-slate-800:is(.dark *){--tw-gradient-from:#1e293b var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 41 59 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.dark\:to-slate-900:is(.dark *){--tw-gradient-to:#0f172a var(--tw-gradient-to-position)}.dark\:fill-slate-500:is(.dark *){fill:#64748b}.dark\:fill-slate-900:is(.dark *){fill:#0f172a}.dark\:text-slate-100:is(.dark *){--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.dark\:text-emerald-400:is(.dark *){--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.dark\:text-sky-300:is(.dark *){--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.dark\:text-sky-400:is(.dark *){--tw-text-opacity:1;color:rgb(56 189 248 / var(--tw-text-opacity, 1))}.dark\:text-slate-200:is(.dark *){--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.dark\:text-slate-300:is(.dark *){--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.dark\:text-slate-400:is(.dark *){--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.dark\:text-slate-900:is(.dark *){--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.dark\:text-slate-950:is(.dark *){--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.dark\:text-white:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.dark\:text-slate-500:is(.dark *){--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.dark\:ring-slate-950:is(.dark *){--tw-ring-opacity:1;--tw-ring-color:rgb(2 6 23 / var(--tw-ring-opacity, 1))}.dark\:selection\:text-sky-300 *:is(.dark *)::selection{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.dark\:selection\:text-sky-300:is(.dark *)::selection{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.dark\:hover\:border-sky-400:hover:is(.dark *){--tw-border-opacity:1;border-color:rgb(56 189 248 / var(--tw-border-opacity, 1))}.dark\:hover\:border-sky-500\/60:hover:is(.dark *){border-color:rgb(14 165 233 / 0.6)}.dark\:hover\:bg-sky-400:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(56 189 248 / var(--tw-bg-opacity, 1))}.dark\:hover\:bg-slate-800:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.dark\:hover\:bg-slate-800\/80:hover:is(.dark *){background-color:rgb(30 41 59 / 0.8)}.dark\:hover\:text-sky-400:hover:is(.dark *){--tw-text-opacity:1;color:rgb(56 189 248 / var(--tw-text-opacity, 1))}.dark\:hover\:text-slate-200:hover:is(.dark *){--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.group:hover .dark\:group-hover\:text-sky-400:is(.dark *){--tw-text-opacity:1;color:rgb(56 189 248 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:ml-1{margin-left:0.25rem}.sm\:h-12{height:3rem}.sm\:h-32{height:8rem}.sm\:w-12{width:3rem}.sm\:w-32{width:8rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:gap-4{gap:1rem}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-16{padding-top:4rem;padding-bottom:4rem}.sm\:py-20{padding-top:5rem;padding-bottom:5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:text-5xl{font-size:3rem;line-height:1}}</style></head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200 selection:bg-sky-500/20 selection:text-sky-600 dark:selection:text-sky-300">
+
+  <!-- 顶部导航栏 -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#home" class="flex items-center gap-2.5 font-semibold text-slate-900 dark:text-white tracking-tight shrink-0">
+        <span class="w-8 h-8 rounded-lg bg-sky-600 text-white flex items-center justify-center shadow-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bot" class="lucide lucide-bot w-4 h-4"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg>
+        </span>
+        <span id="navBrandName" class="text-sm sm:text-base">Robotics Portfolio</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#home" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400 transition">首页</a>
+        <a href="#projects" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400 transition">项目集</a>
+        <a href="#achievements" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400 transition">成果</a>
+        <a href="#about" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400 transition">经历与技能</a>
+        <a href="#contact" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400 transition">联系</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="themeToggleBtn" type="button" aria-label="切换深浅色主题" class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="moon" id="themeIcon" class="lucide lucide-moon w-4 h-4"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+        </button>
+        <button id="openEditorBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-medium shadow-sm transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sliders-horizontal" class="lucide lucide-sliders-horizontal w-3.5 h-3.5"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg>
+          <span>填写信息</span>
+        </button>
+        <button id="mobileMenuBtn" type="button" aria-label="展开导航菜单" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu w-4 h-4"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 移动端折叠导航 -->
+    <div id="mobileNav" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1 text-sm">
+      <a href="#home" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">首页</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">项目集</a>
+      <a href="#achievements" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">成果</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">经历与技能</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">联系</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 首屏 Hero -->
+    <section id="home" class="relative overflow-hidden tech-grid border-b border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+        <div class="flex flex-col-reverse md:flex-row items-start md:items-center justify-between gap-8">
+          <div class="flex-1 min-w-0">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-50 dark:bg-sky-950/60 border border-sky-200/80 dark:border-sky-800/70 text-sky-700 dark:text-sky-300 text-xs font-medium mb-4">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              <span id="heroStatus">开放交流 / 寻找机器人研发机会</span>
+            </div>
+
+            <h1 id="heroName" class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">陈厚丞</h1>
+            <p id="heroRole" class="mt-2 text-base sm:text-lg font-medium text-sky-600 dark:text-sky-400">机器人研发工程师 · 运动控制 / 感知导航 / 整机系统</p>
+            <p id="heroBio" class="mt-4 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl whitespace-pre-line">我是陈厚丞，目前在哈尔滨工业大学重庆研究院从事机器人相关研究与工程实践。我的主要研究方向涵盖机械臂、人形机器人以及 SLAM 与路径规划等领域，专注于推动智能算法与机器人系统在真实场景中的协同落地。非常期待与机器人领域的学者、工程师及产业伙伴开展深入的技术交流与合作，共同推进机器人技术的创新与应用。
+
+I am Houcheng Chen, currently conducting robotics research and engineering at the Chongqing Research Institute of Harbin Institute of Technology (HIT). My primary research interests include robotic manipulators, humanoid robots, as well as SLAM and path planning, with a focus on integrating intelligent algorithms into real-world robotic systems. I look forward to engaging in technical exchange and collaboration with researchers, engineers, and industry partners to advance the innovation and application of robotics.</p>
+
+            <!-- 核心方向标签 -->
+            <div id="heroFocusTags" class="mt-5 flex flex-wrap gap-2">
+        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
+          修正抓取
+        </span>
+      
+        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
+          SLAM 与导航
+        </span>
+      
+        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
+          ROS 2
+        </span>
+      
+        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
+          强化学习
+        </span>
+      </div>
+
+            <!-- 主操作按钮 -->
+            <div class="mt-7 flex flex-wrap items-center gap-3">
+              <a href="#projects" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-sky-500 hover:bg-slate-800 dark:hover:bg-sky-400 text-white dark:text-slate-950 text-sm font-medium shadow-sm transition">
+                <span>浏览项目成果</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-down-right" class="lucide lucide-arrow-down-right w-4 h-4"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></svg>
+              </a>
+              <button id="heroCvBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-sky-500 dark:hover:border-sky-400 text-slate-700 dark:text-slate-200 text-sm font-medium transition">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+                <span>查看 / 下载简历</span>
+              </button>
+              <div id="heroSocialLinks" class="flex items-center gap-1.5 ml-0 sm:ml-1"><a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" title="GitHub" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:text-sky-600 dark:hover:text-sky-400 hover:border-sky-400 transition"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="github" class="lucide lucide-github w-4 h-4"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a><button type="button" data-missing-link="Google Scholar" title="点击去填写 Google Scholar 链接" class="p-2.5 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 text-slate-400 dark:text-slate-500 hover:text-sky-600 hover:border-sky-400 transition"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="graduation-cap" class="lucide lucide-graduation-cap w-4 h-4"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></button><button type="button" data-missing-link="视频主页" title="点击去填写 视频主页 链接" class="p-2.5 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 text-slate-400 dark:text-slate-500 hover:text-sky-600 hover:border-sky-400 transition"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="play-circle" class="lucide lucide-play-circle w-4 h-4"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg></button><button type="button" data-missing-link="LinkedIn" title="点击去填写 LinkedIn 链接" class="p-2.5 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 text-slate-400 dark:text-slate-500 hover:text-sky-600 hover:border-sky-400 transition"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="linkedin" class="lucide lucide-linkedin w-4 h-4"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></button></div>
+            </div>
+          </div>
+
+          <!-- 头像 / 标识位 -->
+          <div class="shrink-0">
+            <div id="heroAvatarWrap" class="w-24 h-24 sm:w-32 sm:h-32 rounded-2xl border-2 border-white dark:border-slate-800 bg-gradient-to-br from-sky-100 to-slate-100 dark:from-slate-800 dark:to-slate-900 shadow-lg flex flex-col items-center justify-center overflow-hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" class="lucide lucide-cpu w-10 h-10 sm:w-12 sm:h-12 text-sky-600 dark:text-sky-400"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg>
+          <span class="text-[11px] font-mono text-slate-500 dark:text-slate-400 mt-1">头像占位</span>
+        </div>
+          </div>
+        </div>
+
+        <!-- 关键数据概览 -->
+        <div id="heroStats" class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white/85 dark:bg-slate-900/75 p-4">
+          <div class="text-xl sm:text-2xl font-bold font-mono text-slate-900 dark:text-white">2</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">机器人核心项目</div>
+        </div>
+      
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white/85 dark:bg-slate-900/75 p-4">
+          <div class="text-xl sm:text-2xl font-bold font-mono text-slate-900 dark:text-white">积累中</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">论文 / 专利 / 竞赛</div>
+        </div>
+      
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white/85 dark:bg-slate-900/75 p-4">
+          <div class="text-xl sm:text-2xl font-bold font-mono text-slate-900 dark:text-white">3</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">硬件与仿真平台</div>
+        </div>
+      
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white/85 dark:bg-slate-900/75 p-4">
+          <div class="text-xl sm:text-2xl font-bold font-mono text-slate-900 dark:text-white">100%</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">真机部署验证</div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- 项目集 Projects -->
+    <section id="projects" class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Selected Projects</p>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1">机器人项目集</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">点击任意项目卡片可查看完整架构、个人负责模块、量化指标与演示链接</p>
+        </div>
+        <div id="projectFilters" class="flex flex-wrap gap-2"><button type="button" data-project-filter="全部" class="px-3 py-1.5 rounded-lg text-xs font-medium transition bg-sky-600 text-white shadow-sm">全部</button><button type="button" data-project-filter="视觉伺服与抓取" class="px-3 py-1.5 rounded-lg text-xs font-medium transition bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-sky-400">视觉伺服与抓取</button><button type="button" data-project-filter="具身智能与仿真" class="px-3 py-1.5 rounded-lg text-xs font-medium transition bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-sky-400">具身智能与仿真</button></div>
+      </div>
+
+      <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article data-open-project="proj-1" class="group cursor-pointer rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-xs hover:shadow-md hover:border-sky-400/80 dark:hover:border-sky-500/60 transition flex flex-col">
+          <div class="relative aspect-video bg-slate-100 dark:bg-slate-950 overflow-hidden border-b border-slate-200/70 dark:border-slate-800">
+            
+            <img src="./assets/project-1/occlusion-cover.png" alt="双臂主动观察与视觉伺服抓取仿真" class="w-full h-full project-cover-contain">
+            <span class="absolute project-cover-badge-bottom left-3 px-2.5 py-0.5 rounded-md text-[11px] font-medium bg-white/90 dark:bg-slate-950/85 text-slate-700 dark:text-slate-200 backdrop-blur border border-slate-200/70 dark:border-slate-700/70">
+              视觉伺服与抓取 · 2026
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 transition">
+              双臂主动观察与视觉伺服抓取仿真
+            </h3>
+            <p class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 line-clamp-2 leading-relaxed">
+              从 Piper 双臂搭建视觉闭环，迭代至双 S1＋D405 小车。右臂主动调整视角，左臂根据夹爪与目标的相对位姿在线修正抓取。
+            </p>
+            
+              <div class="mt-3 inline-flex items-center gap-1.5 text-xs font-mono text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200/70 dark:border-emerald-800/60 px-2.5 py-1 rounded-lg self-start">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="gauge" class="lucide lucide-gauge w-3.5 h-3.5 shrink-0"><path d="m12 14 4-4"></path><path d="M3.34 19a10 10 0 1 1 17.32 0"></path></svg>
+                <span>仿真成功率 85% → 99% · 400 次配对对照</span>
+              </div>
+            
+            <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2 mt-auto">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">MuJoCo 3.4.0</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Piper / S1</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">RealSense D405</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">RGB-D 视觉伺服</span>
+              </div>
+              <span class="text-xs font-medium text-sky-600 dark:text-sky-400 shrink-0 inline-flex items-center gap-0.5">
+                详情 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right w-3.5 h-3.5"><path d="m9 18 6-6-6-6"></path></svg>
+              </span>
+            </div>
+          </div>
+        </article>
+      
+        <article data-open-project="proj-2" class="group cursor-pointer rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-xs hover:shadow-md hover:border-sky-400/80 dark:hover:border-sky-500/60 transition flex flex-col">
+          <div class="relative aspect-video bg-slate-100 dark:bg-slate-950 overflow-hidden border-b border-slate-200/70 dark:border-slate-800">
+            
+            <img src="./assets/project-2/sim-cover.jpg" alt="基于 MuJoCo 4.0 与 Antigravity 的 PiPER 机械臂纯视觉 Sim-to-Real 抓取" class="w-full h-full project-cover-contain">
+            <span class="absolute project-cover-badge-bottom left-3 px-2.5 py-0.5 rounded-md text-[11px] font-medium bg-white/90 dark:bg-slate-950/85 text-slate-700 dark:text-slate-200 backdrop-blur border border-slate-200/70 dark:border-slate-700/70">
+              具身智能与仿真 · 2026
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 transition">
+              基于 MuJoCo 4.0 与 Antigravity 的 PiPER 机械臂纯视觉 Sim-to-Real 抓取
+            </h3>
+            <p class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 line-clamp-2 leading-relaxed">
+              复现 Google DeepMind Antigravity Robotics × MuJoCo 4.0.1 Studio 具身开发工作流，构建 PiPER 6-DOF 两阶段纯视觉 IBVS 闭环抓取系统，并经统一 sim/real 抽象层与安全互锁完成真机落地。
+            </p>
+            
+              <div class="mt-3 inline-flex items-center gap-1.5 text-xs font-mono text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200/70 dark:border-emerald-800/60 px-2.5 py-1 rounded-lg self-start">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="gauge" class="lucide lucide-gauge w-3.5 h-3.5 shrink-0"><path d="m12 14 4-4"></path><path d="M3.34 19a10 10 0 1 1 17.32 0"></path></svg>
+                <span>仿真对抗 15/15 (100%) · 真机连续 3/3 成功</span>
+              </div>
+            
+            <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2 mt-auto">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">MuJoCo 4.0.1</span><span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">MuJoCo Studio</span><span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">PiPER 6-DOF</span><span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Orbbec Gemini 2</span>
+              </div>
+              <span class="text-xs font-medium text-sky-600 dark:text-sky-400 shrink-0 inline-flex items-center gap-0.5">
+                详情 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right w-3.5 h-3.5"><path d="m9 18 6-6-6-6"></path></svg>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 成果与论文 Achievements -->
+    <section id="achievements" class="border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/30">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Publications &amp; Honors</p>
+            <h2 class="text-2xl sm:text-3xl font-bold mt-1">论文、专利与竞赛成果</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">支持按类型筛选，并附带论文链接、代码仓库与 BibTeX 一键复制</p>
+          </div>
+          <div id="achievementFilters" class="flex flex-wrap gap-2"><button type="button" data-ach-filter="全部" class="px-3 py-1.5 rounded-lg text-xs font-medium transition bg-sky-600 text-white shadow-sm">全部</button></div>
+        </div>
+
+        <div id="achievementsList" class="space-y-3"><div class="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center text-sm text-slate-500 dark:text-slate-400">成果持续积累中，后续论文、专利与竞赛获奖将更新于此（可随时点击右上角「填写信息」→「成果管理」添加）。</div></div>
+      </div>
+    </section>
+
+    <!-- 经历与技术栈 About -->
+    <section id="about" class="border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+        <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Background &amp; Stack</p>
+        <h2 class="text-2xl sm:text-3xl font-bold mt-1 mb-8">经历与技术栈</h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- 时间线 -->
+          <div class="lg:col-span-7">
+            <h3 class="text-sm font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-4">教育与科研 / 工程经历</h3>
+            <div id="experienceList" class="relative border-l-2 border-slate-200 dark:border-slate-800 pl-6 space-y-6">
+        <div class="relative">
+          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-sky-500 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+          <div class="text-xs font-mono text-sky-600 dark:text-sky-400">2022 – 至今</div>
+          <h4 class="text-base font-bold text-slate-900 dark:text-white mt-0.5">机械工程 · 研究生阶段</h4>
+          <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400">哈尔滨工业大学</div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">目前重点研究机械臂修正抓取,自主导航,双臂操作</p>
+        </div>
+      
+        <div class="relative">
+          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-sky-500 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+          <div class="text-xs font-mono text-sky-600 dark:text-sky-400">2022 – 2026</div>
+          <h4 class="text-base font-bold text-slate-900 dark:text-white mt-0.5">机械工程（输电线路工程）· 本科</h4>
+          <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400">华北电力大学（保定）</div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">主要学习了机械设计，电气，土木，仿真学相关的知识</p>
+        </div>
+      </div>
+          </div>
+
+          <!-- 技能矩阵 -->
+          <div class="lg:col-span-5">
+            <h3 class="text-sm font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-4">机器人技能栈</h3>
+            <div id="skillsList" class="space-y-4">
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+          <h4 class="text-sm font-bold text-slate-900 dark:text-white mb-2.5">机器人与算法</h4>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">ROS / ROS 2</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">运动控制 (MPC / WBC)</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">强化学习 (RL)</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SLAM / Nav2</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">MoveIt 2</span>
+          </div>
+        </div>
+      
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+          <h4 class="text-sm font-bold text-slate-900 dark:text-white mb-2.5">编程与仿真工具</h4>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">C++ (17/20)</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">PyTorch</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Isaac Lab / MuJoCo</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Linux / Git / Docker</span>
+          </div>
+        </div>
+      
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+          <h4 class="text-sm font-bold text-slate-900 dark:text-white mb-2.5">硬件与嵌入式</h4>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">STM32 / RTOS</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">CAN / EtherCAT</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SolidWorks / URDF</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Jetson / 传感器标定</span><span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">PCB 调试</span>
+          </div>
+        </div>
+      </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系方式 Contact -->
+    <section id="contact" class="border-t border-slate-200/80 dark:border-slate-800/80 bg-white/70 dark:bg-slate-900/40">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14">
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-sm">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold">欢迎联系与技术交流</h2>
+            <p id="contactNote" class="text-sm text-slate-600 dark:text-slate-300 mt-1.5">如果你对我的机器人项目感兴趣，或有合作与岗位机会，欢迎通过邮件或 GitHub 联系我。</p>
+            <p class="mt-3 text-sm font-mono text-sky-600 dark:text-sky-400" id="contactEmailDisplay">2714744971@qq.com</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 shrink-0">
+            <button id="copyEmailBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-sm font-medium transition shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="copy" class="lucide lucide-copy w-4 h-4"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>
+              <span>复制邮箱</span>
+            </button>
+            <button id="exportFromFooterBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-sky-500 text-sm font-medium transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-4 h-4"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+              <span>导出我的网站</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 py-6 text-center text-xs text-slate-500 dark:text-slate-400">
+    <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <span id="footerCopyright">© 2026 陈厚丞 · Robotics Portfolio</span>
+      <span>静态单文件架构 · 可直接部署至 GitHub Pages / Vercel / Cloudflare Pages</span>
+    </div>
+  </footer>
+
+  <!-- 项目详情弹窗 Modal -->
+  <div id="projectModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm p-3 sm:p-6 flex items-center justify-center">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto drawer-scroll shadow-2xl">
+      <div class="sticky top-0 z-10 flex items-center justify-between px-5 py-4 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur">
+        <div class="min-w-0 pr-4">
+          <div class="flex items-center gap-2">
+            <span id="modalCategory" class="px-2 py-0.5 rounded-md text-xs font-medium bg-sky-100 dark:bg-sky-900/60 text-sky-700 dark:text-sky-300"></span>
+            <span id="modalYear" class="text-xs font-mono text-slate-500 dark:text-slate-400"></span>
+          </div>
+          <h3 id="modalTitle" class="text-lg sm:text-xl font-bold mt-1 truncate"></h3>
+        </div>
+        <button id="closeProjectModalBtn" type="button" aria-label="关闭弹窗" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 transition shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-6 space-y-6">
+        <div id="modalMedia" class="rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-950 aspect-video flex items-center justify-center"></div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400 mb-1.5">01 · 项目背景与目标</h4>
+            <p id="modalProblem" class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed"></p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400 mb-1.5">02 · 系统架构与方案</h4>
+            <p id="modalSolution" class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed"></p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400 mb-1.5">03 · 个人负责模块</h4>
+            <p id="modalRole" class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed"></p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1.5">04 · 量化指标与成果</h4>
+            <p id="modalResults" class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed"></p>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">技术栈 / 硬件平台</h4>
+          <div id="modalTags" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <details id="modalGallery" class="hidden rounded-xl border border-slate-200 dark:border-slate-800">
+          <summary class="cursor-pointer px-4 py-3 text-sm font-semibold text-slate-700 dark:text-slate-200">仿真过程与结果图</summary>
+          <div id="modalFigures" class="grid grid-cols-1 gap-5 px-4 pb-4"></div>
+        </details>
+
+        <div id="modalLinks" class="flex flex-wrap gap-3 pt-2 border-t border-slate-200 dark:border-slate-800"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 可视化信息填写抽屉 Editor Drawer -->
+  <div id="editorBackdrop" class="hidden fixed inset-0 z-50 bg-slate-950/50 backdrop-blur-xs flex justify-end">
+    <div class="w-full max-w-xl bg-white dark:bg-slate-900 h-full shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
+      <!-- 抽屉顶部 -->
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
+        <div>
+          <h3 class="font-bold text-base">填写个人与项目信息</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">修改后会实时同步到页面预览，完成后可一键导出 index.html</p>
+        </div>
+        <button id="closeEditorBtn" type="button" aria-label="关闭编辑面板" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- 抽屉 Tab -->
+      <div class="px-5 pt-3 border-b border-slate-200 dark:border-slate-800 flex gap-2 overflow-x-auto text-xs sm:text-sm font-medium">
+        <button type="button" data-editor-tab="profile" class="editor-tab px-3 py-2 border-b-2 border-sky-600 text-sky-600 dark:text-sky-400 shrink-0">基本信息</button>
+        <button type="button" data-editor-tab="projects" class="editor-tab px-3 py-2 border-b-2 border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 shrink-0">项目管理</button>
+        <button type="button" data-editor-tab="achievements" class="editor-tab px-3 py-2 border-b-2 border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 shrink-0">成果管理</button>
+        <button type="button" data-editor-tab="about" class="editor-tab px-3 py-2 border-b-2 border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 shrink-0">经历与技能</button>
+      </div>
+
+      <!-- 抽屉内容区 -->
+      <div id="editorBody" class="flex-1 overflow-y-auto drawer-scroll p-5 space-y-5 text-sm"></div>
+
+      <!-- 抽屉底部操作 -->
+      <div class="px-5 py-4 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60 flex flex-wrap items-center justify-between gap-2">
+        <button id="resetDataBtn" type="button" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          重置默认框架
+        </button>
+        <div class="flex items-center gap-2">
+          <button id="exportHtmlBtn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-medium shadow-sm transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-4 h-4"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+            <span>导出 index.html</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-2 transition-all duration-200 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs sm:text-sm font-medium shadow-lg"></div>
+
+  <script>
+    /* =========================================================================
+     * 网站数据配置区 (SITE_DATA)
+     * 方式一：点击页面右上角「填写信息」在线填写并点击「导出 index.html」
+     * 方式二：直接用任意代码编辑器修改下方 DEFAULT_SITE_DATA 中的字段即可
+     * ========================================================================= */
+    const DEFAULT_SITE_DATA = {
+  "profile": {
+    "brandName": "Robotics Portfolio",
+    "name": "陈厚丞",
+    "role": "机器人研发工程师 · 运动控制 / 感知导航 / 整机系统",
+    "status": "开放交流 / 寻找机器人研发机会",
+    "bio": "我是陈厚丞，目前在哈尔滨工业大学重庆研究院从事机器人相关研究与工程实践。我的主要研究方向涵盖机械臂、人形机器人以及 SLAM 与路径规划等领域，专注于推动智能算法与机器人系统在真实场景中的协同落地。非常期待与机器人领域的学者、工程师及产业伙伴开展深入的技术交流与合作，共同推进机器人技术的创新与应用。\n\nI am Houcheng Chen, currently conducting robotics research and engineering at the Chongqing Research Institute of Harbin Institute of Technology (HIT). My primary research interests include robotic manipulators, humanoid robots, as well as SLAM and path planning, with a focus on integrating intelligent algorithms into real-world robotic systems. I look forward to engaging in technical exchange and collaboration with researchers, engineers, and industry partners to advance the innovation and application of robotics.",
+    "avatarUrl": "",
+    "cvUrl": "",
+    "email": "2714744971@qq.com",
+    "contactNote": "如果你对我的机器人项目感兴趣，或有合作与岗位机会，欢迎通过邮件或 GitHub 联系我。",
+    "focusTags": [
+      "修正抓取",
+      "SLAM 与导航",
+      "ROS 2",
+      "强化学习"
+    ],
+    "socials": {
+      "github": "https://github.com/your-username",
+      "scholar": "",
+      "bilibili": "",
+      "linkedin": ""
+    },
+    "stats": [
+      {
+        "value": "2",
+        "label": "机器人核心项目"
+      },
+      {
+        "value": "积累中",
+        "label": "论文 / 专利 / 竞赛"
+      },
+      {
+        "value": "3",
+        "label": "硬件与仿真平台"
+      },
+      {
+        "value": "100%",
+        "label": "真机部署验证"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "双臂主动观察与视觉伺服抓取仿真",
+      "category": "视觉伺服与抓取",
+      "year": "2026",
+      "metric": "仿真成功率 85% → 99% · 400 次配对对照",
+      "summary": "从 Piper 双臂搭建视觉闭环，迭代至双 S1＋D405 小车。右臂主动调整视角，左臂根据夹爪与目标的相对位姿在线修正抓取。",
+      "mediaType": "image",
+      "mediaUrl": "./assets/project-1/occlusion-cover.png",
+      "mediaFit": "contain",
+      "coverRevision": "observer-jaw-70",
+      "problem": "抓取臂下降时，夹爪可能遮住目标，观察臂自身的夹爪也可能遮挡相机。视野丢失后，抓取点和抓取角度便难以继续修正。\n\n项目参考《Active Observation for Robust Visual Servoing in Robotic Manipulation》，验证主动换位能否维持夹爪和目标的共同视野，并评估手眼标定误差对闭环抓取的影响。",
+      "solution": "右臂腕部 RGB-D 相机同时观测夹爪和目标，在相机坐标系中计算相对位置误差。左臂根据实时观测修正落抓点，并利用可观测的目标方向调整夹爪朝向。\n\n下降前联合选择抓取方向和局部观察位，预测下降路径上的遮挡。视野不足时暂停下降并调整视角，确认夹爪和目标重新可见后继续。\n\n最终平台为基座间距 235 mm 的双 S1 小车，使用 D405 相机模型，计入升降柱、双臂和夹爪的几何约束及遮挡。",
+      "myRole": "搭建 Piper 双臂 MuJoCo 场景，实现夹爪与目标的相对位姿估计、抓取闭环和主动观察状态机。\n\n对比不同物体、观察角度、手眼误差和观察夹爪开合条件，分析失视与对位超时，迭代遮挡预测和换位后的视觉恢复。\n\n将流程迁移到双 S1＋D405 小车模型，加入升降柱避障和观察位与抓取方向的联合优化，完成配对仿真和轨迹回放。",
+      "results": "最终对照使用相同随机样本。长方体、正方体、圆柱体和胶囊体每种每策略各 50 次，共 400 次仿真。初始俯视角 30°，观察夹爪闭合，两臂各注入 10 mm / 3° 的手眼估计误差。\n\n原主动观察策略成功 170/200（85%），联合优化后成功 198/200（99%），提升 14 个百分点。\n\n优化后长方体、圆柱体和胶囊体均为 50/50，正方体为 48/50。两次失败分别为视觉恢复超时和运动对位超时。数据来自 MuJoCo 离线物理仿真，视觉定位使用合成 RGB-D 特征。",
+      "tags": [
+        "MuJoCo 3.4.0",
+        "Piper / S1",
+        "RealSense D405",
+        "RGB-D 视觉伺服",
+        "主动观察",
+        "遮挡预测",
+        "抓取方向与观察位联合优化"
+      ],
+      "codeUrl": "",
+      "videoUrl": "./assets/project-1/grasp-simulation.mp4",
+      "paperUrl": "https://arxiv.org/html/2611.30658v1",
+      "gallery": [
+        {
+          "url": "./assets/project-1/grasp-process.png",
+          "caption": "四种物体的抓取过程及观察臂画面"
+        },
+        {
+          "url": "./assets/project-1/success-rates.png",
+          "caption": "四种物体的配对仿真成功率对照"
+        }
+      ],
+      "failureVideoUrl": "./assets/project-1/failure-case.mp4",
+      "paperLabel": "参考论文",
+      "revision": "active-observation-v17"
+    },
+    {
+      "id": "proj-2",
+      "title": "基于 MuJoCo 4.0 与 Antigravity 的 PiPER 机械臂纯视觉 Sim-to-Real 抓取",
+      "category": "具身智能与仿真",
+      "year": "2026",
+      "metric": "仿真对抗 15/15 (100%) · 真机连续 3/3 成功",
+      "summary": "复现 Google DeepMind Antigravity Robotics × MuJoCo 4.0.1 Studio 具身开发工作流，构建 PiPER 6-DOF 两阶段纯视觉 IBVS 闭环抓取系统，并经统一 sim/real 抽象层与安全互锁完成真机落地。",
+      "mediaType": "image",
+      "mediaUrl": "./assets/project-2/sim-cover.jpg",
+      "mediaFit": "contain",
+      "coverRevision": "piper-sim2real-cover-v1",
+      "problem": "传统机器人仿真场景搭建（MJCF/MjSpec）、视觉伺服调参与真机迁移之间存在明显割裂：仿真常依赖物体真值坐标，缺乏面向实体硬件的关节限位、防撞与防坠落保护，导致策略难以安全复现到真实机械臂。\n\n本项目复现 Google DeepMind 开源的 robotics-antigravity-plugin 与 MuJoCo 4.0.1 Studio 工作流，面向实验室 PiPER 6-DOF 机械臂，验证“AI 辅助热重载仿真 → 零真值纯视觉闭环 → 扰动对抗压测 → 分阶段真机部署”的全链路 Sim-to-Real 工程方案。",
+      "solution": "仿真端基于 MuJoCo 4.0.1 MjSpec 程序化搭建 PiPER 桌面抓取场景，校准真实夹爪接触中心（grasp_pad）与眼在手下视相机（wrist_down），采用规范初值 6-DOF DLS 逆解消除腕部翻转奇异，配合 condim=6 摩擦模型与 9 阶段抓取状态机完成稳定抓放；同时通过解耦 Sim/Viewer 插件在 Studio 浏览器中实现 12 FPS 实时画中画（PiP）与 OpenCV 检测叠加。\n\n感知层坚持零仿真真值作弊：顶视 RGB 相机经 HSV 分割与针孔射线-桌面投影完成粗定位，腕部悬停平面解析 IBVS 视觉伺服动态消除位姿残差；针对真实实验室冷光反光与夹爪遮挡，优化了低亮度黑垫分割与可达内点选取。\n\n迁移层构建统一的 sim/real PiperDevice 设备抽象层，复用核心规划与视觉代码，并强制执行固件关节软限位、指尖防撞桌面预检、25°/s 平滑插值以及“必须回直立零位（误差 < 1.5°）后再下使能”的硬件级防坠落互锁。",
+      "myRole": "搭建 Antigravity Robotics 插件与 MuJoCo 4.0.1 Studio 浏览器热重载环境，导入实验室 PiPER 6-DOF 模型并完成夹爪接触中心校准、下视腕部相机配置、规范初值 6-DOF DLS IK 与 9 阶段抓取状态机开发。\n\n实现两阶段纯 RGB OpenCV 视觉感知链路（顶视粗定位 + 腕部 IBVS 精对准）及 12 FPS Studio 画中画监控插件，编写 5 轮随机化扰动与 12 mm 标定偏差注入的自动化对抗测试（Gauntlet）。\n\n封装跨平台 sim/real 统一设备层与安全护栏，在 Ubuntu 22.04（can0 1 Mbps + Orbbec Gemini 2 UVC 相机）真机环境完成 CAN 通信排障、手眼标定校验及 Stage 0/1/2 分阶段实机抓放验证。",
+      "results": "仿真对抗压测：在 5 轮随机化测试中（随机物体位姿/朝向、质量 ±15%、摩擦 ±15%，并在后 4 轮人为注入 12 mm 顶视标定偏差），红方块、黄圆柱、绿球共 15/15（100%）全部通过；顶视初始误差 0.8–3.0 mm，腕部 IBVS 闭环可将 12 mm 级注入偏差稳定收敛至 0.1–2.0 mm。\n\n真机分阶段验证（PiPER + Orbbec Gemini 2，手眼标定标准差 1.17 mm）：Stage 0 只读感知与 6 路点 IK/防撞预检全部通过；Stage 1 25°/s 悬停空跑关节跟踪误差 ≤ 1.3°、回零误差 0.04°；Stage 2 实体抓取连续 3/3 稳定将白桌小黄鸭抓取并精准放置至黑色目标垫，收尾回直立零位误差 0.32°–0.70°（远低于 1.5° 安全阈值）。",
+      "tags": [
+        "MuJoCo 4.0.1",
+        "MuJoCo Studio",
+        "PiPER 6-DOF",
+        "Orbbec Gemini 2",
+        "眼在手 IBVS",
+        "Sim-to-Real",
+        "Agentic Workflow",
+        "安全互锁"
+      ],
+      "codeUrl": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+      "videoUrl": "",
+      "paperUrl": "",
+      "gallery": [
+        {
+          "url": "./assets/project-2/workflow.png",
+          "caption": "全流程架构图：从 MuJoCo 4.0.1 仿真建模、两阶段纯视觉闭环与对抗压测到 PiPER 真机分阶段部署"
+        },
+        {
+          "url": "./assets/project-2/highlights.png",
+          "caption": "项目四大核心技术特点：热重载仿真、零真值 IBVS 闭环、高保真物理与同构安全互锁"
+        },
+        {
+          "url": "./assets/project-2/sim-overhead-detect.jpg",
+          "caption": "仿真端纯视觉感知：顶视 OpenCV 分割与针孔投影定位（零仿真真值作弊）"
+        },
+        {
+          "url": "./assets/project-2/real-before-after.jpg",
+          "caption": "真机 Stage 2 抓放实测对比：Orbbec Gemini 2 识别白桌小黄鸭与黑垫并连续 3/3 精准放置"
+        }
+      ],
+      "revision": "piper-sim2real-v1"
+    }
+  ],
+  "achievements": [],
+  "experiences": [
+    {
+      "id": "exp-1",
+      "period": "2022 – 至今",
+      "title": "机械工程 · 研究生阶段",
+      "org": "哈尔滨工业大学",
+      "detail": "目前重点研究机械臂修正抓取,自主导航,双臂操作"
+    },
+    {
+      "id": "exp-2",
+      "period": "2022 – 2026",
+      "title": "机械工程（输电线路工程）· 本科",
+      "org": "华北电力大学（保定）",
+      "detail": "主要学习了机械设计，电气，土木，仿真学相关的知识"
+    }
+  ],
+  "skills": [
+    {
+      "group": "机器人与算法",
+      "items": [
+        "ROS / ROS 2",
+        "运动控制 (MPC / WBC)",
+        "强化学习 (RL)",
+        "SLAM / Nav2",
+        "MoveIt 2"
+      ]
+    },
+    {
+      "group": "编程与仿真工具",
+      "items": [
+        "C++ (17/20)",
+        "Python",
+        "PyTorch",
+        "Isaac Lab / MuJoCo",
+        "Linux / Git / Docker"
+      ]
+    },
+    {
+      "group": "硬件与嵌入式",
+      "items": [
+        "STM32 / RTOS",
+        "CAN / EtherCAT",
+        "SolidWorks / URDF",
+        "Jetson / 传感器标定",
+        "PCB 调试"
+      ]
+    }
+  ]
+};
+
+    const STORAGE_KEY = 'robotics_portfolio_data_v4';
+    const THEME_KEY = 'robotics_portfolio_theme_v1';
+
+    let siteData = loadSiteData();
+    let activeProjectCategory = '全部';
+    let activeAchievementType = '全部';
+    let activeEditorTab = 'profile';
+    let confirmResetArmed = false;
+    let toastTimer = null;
+
+    function deepClone(obj) {
+      return JSON.parse(JSON.stringify(obj));
+    }
+
+    function loadSiteData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.profile && Array.isArray(parsed.projects)) {
+            let updated = false;
+            for (const currentProject of DEFAULT_SITE_DATA.projects) {
+              const savedProject = parsed.projects.find(project => project.id === currentProject.id);
+              if (savedProject && currentProject.revision && savedProject.revision !== currentProject.revision) {
+                Object.assign(savedProject, deepClone(currentProject), {
+                  codeUrl: currentProject.codeUrl || savedProject.codeUrl || ''
+                });
+                updated = true;
+              } else if (savedProject && currentProject.coverRevision && savedProject.coverRevision !== currentProject.coverRevision) {
+                savedProject.mediaUrl = currentProject.mediaUrl;
+                savedProject.mediaFit = currentProject.mediaFit;
+                savedProject.coverRevision = currentProject.coverRevision;
+                updated = true;
+              }
+            }
+            if (updated) {
+              try { localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed)); } catch (e) {}
+            }
+            return parsed;
+          }
+        }
+      } catch (e) {
+        // sandboxed storage fallback
+      }
+      return deepClone(DEFAULT_SITE_DATA);
+    }
+
+    function saveSiteData() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(siteData));
+      } catch (e) {
+        // ignore storage restrictions
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-2');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-2');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('复制失败，请手动选中复制');
+      }
+      document.body.removeChild(ta);
+    }
+
+    /* 机器人矢量占位示意图（用户未填图片/视频链接时显示） */
+    function renderSchematicSvg(type) {
+      const map = {
+        'schematic-quadruped': `
+          <svg viewBox="0 0 400 225" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" class="fill-slate-100 dark:fill-slate-900"/>
+            <g stroke="currentColor" class="text-sky-500/20" stroke-width="1">
+              <path d="M0 45H400M0 90H400M0 135H400M0 180H400M80 0V225M160 0V225M240 0V225M320 0V225"/>
+            </g>
+            <g class="text-sky-600 dark:text-sky-400" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="135" y="74" width="130" height="32" rx="10" class="fill-sky-500/10"/>
+              <circle cx="155" cy="90" r="6" class="fill-sky-500/30"/>
+              <circle cx="245" cy="90" r="6" class="fill-sky-500/30"/>
+              <path d="M155 96 L138 136 L148 176"/>
+              <path d="M172 106 L160 140 L170 176" opacity="0.5"/>
+              <path d="M245 96 L262 136 L252 176"/>
+              <path d="M228 106 L240 140 L230 176" opacity="0.5"/>
+              <path d="M115 178 H285" stroke-dasharray="5 5" opacity="0.5"/>
+            </g>
+            <text x="200" y="206" text-anchor="middle" class="fill-slate-400 dark:fill-slate-500 text-[11px] font-mono">QUADRUPED DEMO SLOT · 可替换为实机图或视频</text>
+          </svg>`,
+        'schematic-arm': `
+          <svg viewBox="0 0 400 225" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" class="fill-slate-100 dark:fill-slate-900"/>
+            <g stroke="currentColor" class="text-sky-500/20" stroke-width="1">
+              <path d="M0 45H400M0 90H400M0 135H400M0 180H400M80 0V225M160 0V225M240 0V225M320 0V225"/>
+            </g>
+            <g class="text-sky-600 dark:text-sky-400" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="112" y="156" width="60" height="20" rx="5" class="fill-sky-500/15"/>
+              <path d="M142 156 L176 92 L248 76 L274 114"/>
+              <circle cx="142" cy="156" r="7" class="fill-white dark:fill-slate-900"/>
+              <circle cx="176" cy="92" r="7" class="fill-white dark:fill-slate-900"/>
+              <circle cx="248" cy="76" r="6" class="fill-white dark:fill-slate-900"/>
+              <path d="M264 114 H284 M266 114 L262 132 M282 114 L286 132"/>
+              <rect x="262" y="140" width="24" height="24" rx="4" stroke-dasharray="4 3" class="fill-emerald-500/15 text-emerald-500"/>
+            </g>
+            <text x="200" y="206" text-anchor="middle" class="fill-slate-400 dark:fill-slate-500 text-[11px] font-mono">MANIPULATOR DEMO SLOT · 可替换为抓取实拍图</text>
+          </svg>`,
+        'schematic-slam': `
+          <svg viewBox="0 0 400 225" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" class="fill-slate-100 dark:fill-slate-900"/>
+            <g stroke="currentColor" class="text-sky-500/20" stroke-width="1">
+              <path d="M0 45H400M0 90H400M0 135H400M0 180H400M80 0V225M160 0V225M240 0V225M320 0V225"/>
+            </g>
+            <g class="text-sky-600 dark:text-sky-400" stroke="currentColor" stroke-width="2">
+              <circle cx="200" cy="108" r="56" stroke-dasharray="4 4" opacity="0.45"/>
+              <circle cx="200" cy="108" r="32" stroke-dasharray="3 3" opacity="0.65"/>
+              <path d="M96 154 C135 140, 155 110, 200 108 C242 106, 260 72, 304 62" stroke-width="2.5" class="text-emerald-500"/>
+              <circle cx="200" cy="108" r="8" class="fill-sky-500/30"/>
+              <rect x="115" y="55" width="32" height="22" rx="3" class="fill-slate-400/20" stroke-opacity="0.5"/>
+              <rect x="260" y="128" width="44" height="26" rx="3" class="fill-slate-400/20" stroke-opacity="0.5"/>
+            </g>
+            <text x="200" y="206" text-anchor="middle" class="fill-slate-400 dark:fill-slate-500 text-[11px] font-mono">SLAM &amp; NAV DEMO SLOT · 可替换为点云或建图画面</text>
+          </svg>`,
+        'schematic-hardware': `
+          <svg viewBox="0 0 400 225" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" class="fill-slate-100 dark:fill-slate-900"/>
+            <g stroke="currentColor" class="text-sky-500/20" stroke-width="1">
+              <path d="M0 45H400M0 90H400M0 135H400M0 180H400M80 0V225M160 0V225M240 0V225M320 0V225"/>
+            </g>
+            <g class="text-sky-600 dark:text-sky-400" stroke="currentColor" stroke-width="2.2">
+              <circle cx="200" cy="106" r="52" class="fill-sky-500/10"/>
+              <circle cx="200" cy="106" r="34" stroke-dasharray="6 4"/>
+              <circle cx="200" cy="106" r="14" class="fill-sky-500/25"/>
+              <circle cx="200" cy="72" r="5"/>
+              <circle cx="229" cy="123" r="5"/>
+              <circle cx="171" cy="123" r="5"/>
+              <path d="M120 106 H148 M252 106 H280" stroke-dasharray="3 3"/>
+            </g>
+            <text x="200" y="206" text-anchor="middle" class="fill-slate-400 dark:fill-slate-500 text-[11px] font-mono">ACTUATOR &amp; CAD SLOT · 可替换为渲染图或实拍</text>
+          </svg>`
+      };
+      return map[type] || map['schematic-quadruped'];
+    }
+
+    function renderMediaElement(project) {
+      const url = (project.mediaUrl || '').trim();
+      if (!url) {
+        return renderSchematicSvg(project.mediaType);
+      }
+      if (/\.(mp4|webm|ogg)(\?.*)?$/i.test(url)) {
+        return `<video src="${escapeHtml(url)}" class="w-full h-full object-cover" autoplay loop muted playsinline controls></video>`;
+      }
+      const fit = project.mediaFit === 'contain' ? 'project-cover-contain' : 'object-cover';
+      return `<img src="${escapeHtml(url)}" alt="${escapeHtml(project.title)}" class="w-full h-full ${fit}" />`;
+    }
+
+    /* 主页面渲染 */
+    function renderAll() {
+      renderProfile();
+      renderProjects();
+      renderAchievements();
+      renderAbout();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function renderProfile() {
+      const p = siteData.profile;
+      document.title = `${p.name} | ${p.brandName}`;
+      document.getElementById('navBrandName').textContent = p.brandName || 'Robotics Portfolio';
+      document.getElementById('heroStatus').textContent = p.status || '';
+      document.getElementById('heroName').textContent = p.name || '[你的姓名]';
+      document.getElementById('heroRole').textContent = p.role || '';
+      document.getElementById('heroBio').textContent = p.bio || '';
+      document.getElementById('contactNote').textContent = p.contactNote || '';
+      document.getElementById('contactEmailDisplay').textContent = p.email || 'your.email@example.com';
+      document.getElementById('footerCopyright').textContent = `© ${new Date().getFullYear()} ${p.name || '[你的姓名]'} · ${p.brandName || 'Robotics Portfolio'}`;
+
+      const avatarWrap = document.getElementById('heroAvatarWrap');
+      if (p.avatarUrl && p.avatarUrl.trim()) {
+        avatarWrap.innerHTML = `<img src="${escapeHtml(p.avatarUrl.trim())}" alt="${escapeHtml(p.name)}" class="w-full h-full object-cover" />`;
+      } else {
+        avatarWrap.innerHTML = `
+          <i data-lucide="cpu" class="w-10 h-10 sm:w-12 sm:h-12 text-sky-600 dark:text-sky-400"></i>
+          <span class="text-[11px] font-mono text-slate-500 dark:text-slate-400 mt-1">头像占位</span>
+        `;
+      }
+
+      const tagsEl = document.getElementById('heroFocusTags');
+      tagsEl.innerHTML = (p.focusTags || []).map(tag => `
+        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
+          ${escapeHtml(tag)}
+        </span>
+      `).join('');
+
+      const socials = p.socials || {};
+      const socialItems = [
+        { key: 'github', label: 'GitHub', icon: 'github' },
+        { key: 'scholar', label: 'Google Scholar', icon: 'graduation-cap' },
+        { key: 'bilibili', label: '视频主页', icon: 'play-circle' },
+        { key: 'linkedin', label: 'LinkedIn', icon: 'linkedin' }
+      ];
+      const socialWrap = document.getElementById('heroSocialLinks');
+      socialWrap.innerHTML = socialItems.map(item => {
+        const href = (socials[item.key] || '').trim();
+        if (href) {
+          return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" title="${item.label}" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:text-sky-600 dark:hover:text-sky-400 hover:border-sky-400 transition"><i data-lucide="${item.icon}" class="w-4 h-4"></i></a>`;
+        }
+        return `<button type="button" data-missing-link="${item.label}" title="点击去填写 ${item.label} 链接" class="p-2.5 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 text-slate-400 dark:text-slate-500 hover:text-sky-600 hover:border-sky-400 transition"><i data-lucide="${item.icon}" class="w-4 h-4"></i></button>`;
+      }).join('');
+
+      const statsEl = document.getElementById('heroStats');
+      const visibleStats = (p.stats || []).filter(st => (st.value || '').trim() || (st.label || '').trim());
+      statsEl.innerHTML = visibleStats.map(st => `
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white/85 dark:bg-slate-900/75 p-4">
+          <div class="text-xl sm:text-2xl font-bold font-mono text-slate-900 dark:text-white">${escapeHtml(st.value)}</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${escapeHtml(st.label)}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderProjects() {
+      const categories = ['全部', ...Array.from(new Set(siteData.projects.map(p => p.category).filter(Boolean)))];
+      if (!categories.includes(activeProjectCategory)) {
+        activeProjectCategory = '全部';
+      }
+
+      const filtersEl = document.getElementById('projectFilters');
+      filtersEl.innerHTML = categories.map(cat => {
+        const active = cat === activeProjectCategory;
+        return `<button type="button" data-project-filter="${escapeHtml(cat)}" class="px-3 py-1.5 rounded-lg text-xs font-medium transition ${
+          active
+            ? 'bg-sky-600 text-white shadow-sm'
+            : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-sky-400'
+        }">${escapeHtml(cat)}</button>`;
+      }).join('');
+
+      const filtered = activeProjectCategory === '全部'
+        ? siteData.projects
+        : siteData.projects.filter(p => p.category === activeProjectCategory);
+
+      const gridEl = document.getElementById('projectsGrid');
+      if (!filtered.length) {
+        gridEl.innerHTML = `<div class="col-span-full rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center text-sm text-slate-500">当前分类下暂无项目，点击右上角「填写信息」可添加新项目。</div>`;
+        return;
+      }
+
+      gridEl.innerHTML = filtered.map(proj => `
+        <article data-open-project="${escapeHtml(proj.id)}" class="group cursor-pointer rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-xs hover:shadow-md hover:border-sky-400/80 dark:hover:border-sky-500/60 transition flex flex-col">
+          <div class="relative aspect-video bg-slate-100 dark:bg-slate-950 overflow-hidden border-b border-slate-200/70 dark:border-slate-800">
+            ${renderMediaElement(proj)}
+            <span class="absolute ${proj.mediaFit === 'contain' ? 'project-cover-badge-bottom' : 'top-3'} left-3 px-2.5 py-0.5 rounded-md text-[11px] font-medium bg-white/90 dark:bg-slate-950/85 text-slate-700 dark:text-slate-200 backdrop-blur border border-slate-200/70 dark:border-slate-700/70">
+              ${escapeHtml(proj.category)} · ${escapeHtml(proj.year)}
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 transition">
+              ${escapeHtml(proj.title)}
+            </h3>
+            <p class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 line-clamp-2 leading-relaxed">
+              ${escapeHtml(proj.summary)}
+            </p>
+            ${proj.metric ? `
+              <div class="mt-3 inline-flex items-center gap-1.5 text-xs font-mono text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200/70 dark:border-emerald-800/60 px-2.5 py-1 rounded-lg self-start">
+                <i data-lucide="gauge" class="w-3.5 h-3.5 shrink-0"></i>
+                <span>${escapeHtml(proj.metric)}</span>
+              </div>
+            ` : ''}
+            <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2 mt-auto">
+              <div class="flex flex-wrap gap-1.5">
+                ${(proj.tags || []).slice(0, 4).map(t => `<span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${escapeHtml(t)}</span>`).join('')}
+              </div>
+              <span class="text-xs font-medium text-sky-600 dark:text-sky-400 shrink-0 inline-flex items-center gap-0.5">
+                详情 <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderAchievements() {
+      const types = ['全部', ...Array.from(new Set(siteData.achievements.map(a => a.type).filter(Boolean)))];
+      if (!types.includes(activeAchievementType)) {
+        activeAchievementType = '全部';
+      }
+
+      document.getElementById('achievementFilters').innerHTML = types.map(tp => {
+        const active = tp === activeAchievementType;
+        return `<button type="button" data-ach-filter="${escapeHtml(tp)}" class="px-3 py-1.5 rounded-lg text-xs font-medium transition ${
+          active
+            ? 'bg-sky-600 text-white shadow-sm'
+            : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-sky-400'
+        }">${escapeHtml(tp)}</button>`;
+      }).join('');
+
+      const filtered = activeAchievementType === '全部'
+        ? siteData.achievements
+        : siteData.achievements.filter(a => a.type === activeAchievementType);
+
+      const listEl = document.getElementById('achievementsList');
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center text-sm text-slate-500 dark:text-slate-400">成果持续积累中，后续论文、专利与竞赛获奖将更新于此（可随时点击右上角「填写信息」→「成果管理」添加）。</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(item => `
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2 mb-1.5">
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border border-sky-200/60 dark:border-sky-800/60">${escapeHtml(item.type)}</span>
+              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">${escapeHtml(item.year)}</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400">${escapeHtml(item.venue)}</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white leading-snug">${escapeHtml(item.title)}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">${escapeHtml(item.authors)}</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            ${item.paperUrl ? `<a href="${escapeHtml(item.paperUrl)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-medium hover:border-sky-500 hover:text-sky-600 transition">PDF / 原文</a>` : ''}
+            ${item.codeUrl ? `<a href="${escapeHtml(item.codeUrl)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-medium hover:border-sky-500 hover:text-sky-600 transition">Code</a>` : ''}
+            ${item.bibtex ? `<button type="button" data-copy-bib="${escapeHtml(item.id)}" class="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-600 hover:text-white text-xs font-mono transition">复制 BibTeX</button>` : ''}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderAbout() {
+      const expEl = document.getElementById('experienceList');
+      expEl.innerHTML = (siteData.experiences || []).map(exp => `
+        <div class="relative">
+          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-sky-500 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+          <div class="text-xs font-mono text-sky-600 dark:text-sky-400">${escapeHtml(exp.period)}</div>
+          <h4 class="text-base font-bold text-slate-900 dark:text-white mt-0.5">${escapeHtml(exp.title)}</h4>
+          <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400">${escapeHtml(exp.org)}</div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">${escapeHtml(exp.detail)}</p>
+        </div>
+      `).join('');
+
+      const skillsEl = document.getElementById('skillsList');
+      skillsEl.innerHTML = (siteData.skills || []).map(sk => `
+        <div class="rounded-xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+          <h4 class="text-sm font-bold text-slate-900 dark:text-white mb-2.5">${escapeHtml(sk.group)}</h4>
+          <div class="flex flex-wrap gap-1.5">
+            ${(sk.items || []).map(it => `<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${escapeHtml(it)}</span>`).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* 项目详情弹窗 */
+    function openProjectModal(projectId) {
+      const proj = siteData.projects.find(p => p.id === projectId);
+      if (!proj) return;
+      document.getElementById('modalCategory').textContent = proj.category || '项目';
+      document.getElementById('modalYear').textContent = proj.year || '';
+      document.getElementById('modalTitle').textContent = proj.title || '';
+      document.getElementById('modalMedia').innerHTML = renderMediaElement(proj);
+      document.getElementById('modalProblem').textContent = proj.problem || '待补充项目背景。';
+      document.getElementById('modalSolution').textContent = proj.solution || '待补充系统方案。';
+      document.getElementById('modalRole').textContent = proj.myRole || '待补充个人负责模块。';
+      document.getElementById('modalResults').textContent = proj.results || '待补充量化指标。';
+      const figures = Array.isArray(proj.gallery) ? proj.gallery : [];
+      const gallery = document.getElementById('modalGallery');
+      gallery.open = false;
+      gallery.classList.toggle('hidden', !figures.length);
+      document.getElementById('modalFigures').innerHTML = figures.map(figure => `
+        <figure>
+          <img src="${escapeHtml(figure.url)}" alt="${escapeHtml(figure.caption)}" loading="lazy" class="block w-full h-auto rounded-lg border border-slate-200 dark:border-slate-800">
+          <figcaption class="mt-2 text-xs text-slate-500 dark:text-slate-400">${escapeHtml(figure.caption)}</figcaption>
+        </figure>
+      `).join('');
+      for (const id of ['modalProblem', 'modalSolution', 'modalRole', 'modalResults']) {
+        document.getElementById(id).style.whiteSpace = figures.length ? 'pre-line' : '';
+      }
+      document.getElementById('modalTags').innerHTML = (proj.tags || []).map(t => `<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${escapeHtml(t)}</span>`).join('');
+
+      const linkBtns = [];
+      if (proj.videoUrl) linkBtns.push(`<a href="${escapeHtml(proj.videoUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-medium transition"><i data-lucide="play-circle" class="w-4 h-4"></i>演示视频</a>`);
+      if (proj.failureVideoUrl) linkBtns.push(`<a href="${escapeHtml(proj.failureVideoUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-sky-500 text-xs sm:text-sm font-medium transition"><i data-lucide="play-circle" class="w-4 h-4"></i>失败案例回放</a>`);
+      if (proj.codeUrl) linkBtns.push(`<a href="${escapeHtml(proj.codeUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-sky-500 text-xs sm:text-sm font-medium transition"><i data-lucide="github" class="w-4 h-4"></i>代码仓库</a>`);
+      if (proj.paperUrl) linkBtns.push(`<a href="${escapeHtml(proj.paperUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-sky-500 text-xs sm:text-sm font-medium transition"><i data-lucide="file-text" class="w-4 h-4"></i>${escapeHtml(proj.paperLabel || '论文 / 技术报告')}</a>`);
+      if (!linkBtns.length) {
+        linkBtns.push(`<button type="button" data-jump-edit-proj="${escapeHtml(proj.id)}" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-dashed border-sky-400 text-sky-600 dark:text-sky-400 text-xs sm:text-sm font-medium hover:bg-sky-50 dark:hover:bg-sky-950/40 transition"><i data-lucide="pencil" class="w-4 h-4"></i>去填写该项目的演示视频 / 代码链接</button>`);
+      }
+      document.getElementById('modalLinks').innerHTML = linkBtns.join('');
+      document.getElementById('projectModal').classList.remove('hidden');
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function closeProjectModal() {
+      document.getElementById('projectModal').classList.add('hidden');
+    }
+
+    /* 可视化编辑器渲染 */
+    function renderEditor() {
+      const body = document.getElementById('editorBody');
+      document.querySelectorAll('.editor-tab').forEach(btn => {
+        const isActive = btn.dataset.editorTab === activeEditorTab;
+        btn.classList.toggle('border-sky-600', isActive);
+        btn.classList.toggle('text-sky-600', isActive);
+        btn.classList.toggle('dark:text-sky-400', isActive);
+        btn.classList.toggle('border-transparent', !isActive);
+        btn.classList.toggle('text-slate-500', !isActive);
+      });
+
+      const inputCls = 'w-full mt-1 px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/40 focus:border-sky-500';
+      const labelCls = 'block text-xs font-medium text-slate-600 dark:text-slate-300';
+
+      if (activeEditorTab === 'profile') {
+        const p = siteData.profile;
+        body.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="${labelCls}">姓名 / 昵称<input data-profile-field="name" value="${escapeHtml(p.name)}" class="${inputCls}" /></label>
+            <label class="${labelCls}">网站标题（左上角）<input data-profile-field="brandName" value="${escapeHtml(p.brandName)}" class="${inputCls}" /></label>
+          </div>
+          <label class="${labelCls}">一句话定位<input data-profile-field="role" value="${escapeHtml(p.role)}" class="${inputCls}" /></label>
+          <label class="${labelCls}">当前状态标签<input data-profile-field="status" value="${escapeHtml(p.status)}" class="${inputCls}" /></label>
+          <label class="${labelCls}">个人简介<textarea rows="3" data-profile-field="bio" class="${inputCls}">${escapeHtml(p.bio)}</textarea></label>
+          <label class="${labelCls}">研究 / 工程方向标签（用英文逗号分隔）<input data-profile-tags="true" value="${escapeHtml((p.focusTags || []).join(', '))}" class="${inputCls}" /></label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="${labelCls}">联系邮箱<input data-profile-field="email" value="${escapeHtml(p.email)}" class="${inputCls}" /></label>
+            <label class="${labelCls}">简历 PDF 链接<input data-profile-field="cvUrl" placeholder="https://..." value="${escapeHtml(p.cvUrl)}" class="${inputCls}" /></label>
+          </div>
+          <label class="${labelCls}">头像图片链接（可选，留空显示默认图标）<input data-profile-field="avatarUrl" placeholder="https://... 或本地相对路径" value="${escapeHtml(p.avatarUrl)}" class="${inputCls}" /></label>
+          <div class="pt-2 border-t border-slate-200 dark:border-slate-800">
+            <div class="text-xs font-semibold text-slate-500 mb-2">外部主页链接（留空则显示待填状态）</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="${labelCls}">GitHub<input data-social-field="github" value="${escapeHtml(p.socials.github || '')}" class="${inputCls}" /></label>
+              <label class="${labelCls}">Google Scholar<input data-social-field="scholar" value="${escapeHtml(p.socials.scholar || '')}" class="${inputCls}" /></label>
+              <label class="${labelCls}">B站 / YouTube<input data-social-field="bilibili" value="${escapeHtml(p.socials.bilibili || '')}" class="${inputCls}" /></label>
+              <label class="${labelCls}">LinkedIn<input data-social-field="linkedin" value="${escapeHtml(p.socials.linkedin || '')}" class="${inputCls}" /></label>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-200 dark:border-slate-800 space-y-2.5">
+            <div class="text-xs font-semibold text-slate-500">首屏数据概览卡片（可自由修改数字或标题，两项都留空则隐藏该卡片）</div>
+            ${(p.stats || []).map((st, idx) => `
+              <div class="grid grid-cols-2 gap-2.5">
+                <label class="${labelCls}">卡片 #${idx + 1} 数值<input data-stat-idx="${idx}" data-stat-field="value" value="${escapeHtml(st.value)}" class="${inputCls}" /></label>
+                <label class="${labelCls}">卡片 #${idx + 1} 标题<input data-stat-idx="${idx}" data-stat-field="label" value="${escapeHtml(st.label)}" class="${inputCls}" /></label>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (activeEditorTab === 'projects') {
+        body.innerHTML = `
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-slate-500">共 ${siteData.projects.length} 个项目，支持填写图片/MP4 链接</span>
+            <button id="addProjectBtn" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-medium transition">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i> 新增项目
+            </button>
+          </div>
+          <div class="space-y-4">
+            ${siteData.projects.map((proj, idx) => `
+              <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-4 space-y-3 bg-slate-50/70 dark:bg-slate-950/50">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono font-semibold text-sky-600 dark:text-sky-400">项目 #${idx + 1}</span>
+                  <button type="button" data-del-project="${escapeHtml(proj.id)}" class="text-xs text-rose-500 hover:text-rose-600 font-medium">删除</button>
+                </div>
+                <label class="${labelCls}">项目名称<input data-proj-id="${escapeHtml(proj.id)}" data-proj-field="title" value="${escapeHtml(proj.title)}" class="${inputCls}" /></label>
+                <div class="grid grid-cols-2 gap-3">
+                  <label class="${labelCls}">分类<input data-proj-id="${escapeHtml(proj.id)}" data-proj-field="category" value="${escapeHtml(proj.category)}" class="${inputCls}" /></label>
+                  <label class="${labelCls}">年份<input data-proj-id="${escapeHtml(proj.id)}" data-proj-field="year" value="${escapeHtml(proj.year)}" class="${inputCls}" /></label>
+                </div>
+                <label class="${labelCls}">关键指标高亮（如 1kHz · 成功率 95%）<input data-proj-id="${escapeHtml(proj.id)}" data-proj-field="metric" value="${escapeHtml(proj.metric)}" class="${inputCls}" /></label>
+                <label class="${labelCls}">卡片简介<textarea rows="2" data-proj-id="${escapeHtml(proj.id)}" data-proj-field="summary" class="${inputCls}">${escapeHtml(proj.summary)}</textarea></label>
+                <label class="${labelCls}">封面图片或 MP4 链接（留空显示工程示意图）<input data-proj-id="${escapeHtml(proj.id)}" data-proj-field="mediaUrl" placeholder="https://... 或 assets/demo.mp4" value="${escapeHtml(proj.mediaUrl || '')}" class="${inputCls}" /></label>
+                <label class="${labelCls}">01 · 背景与目标<textarea rows="2" data-proj-id="${escapeHtml(proj.id)}" data-proj-field="problem" class="${inputCls}">${escapeHtml(proj.problem)}</textarea></label>
+                <label class="${labelCls}">02 · 系统方案<textarea rows="2" data-proj-id="${escapeHtml(proj.id)}" data-proj-field="solution" class="${inputCls}">${escapeHtml(proj.solution)}</textarea></label>
+                <label class="${labelCls}">03 · 个人负责模块<textarea rows="2" data-proj-id="${escapeHtml(proj.id)}" data-proj-field="myRole" class="${inputCls}">${escapeHtml(proj.myRole)}</textarea></label>
+                <label class="${labelCls}">04 · 量化成果<textarea rows="2" data-proj-id="${escapeHtml(proj.id)}" data-proj-field="results" class="${inputCls}">${escapeHtml(proj.results)}</textarea></label>
+                <label class="${labelCls}">技术栈标签（英文逗号分隔）<input data-proj-id="${escapeHtml(proj.id)}" data-proj-tags="true" value="${escapeHtml((proj.tags || []).join(', '))}" class="${inputCls}" /></label>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                  <label class="${labelCls}">演示视频链接<input data-proj-id="${escapeHtml(proj.id)}" data-proj-field="videoUrl" value="${escapeHtml(proj.videoUrl || '')}" class="${inputCls}" /></label>
+                  <label class="${labelCls}">代码仓库<input data-proj-id="${escapeHtml(proj.id)}" data-proj-field="codeUrl" value="${escapeHtml(proj.codeUrl || '')}" class="${inputCls}" /></label>
+                  <label class="${labelCls}">论文 / 报告<input data-proj-id="${escapeHtml(proj.id)}" data-proj-field="paperUrl" value="${escapeHtml(proj.paperUrl || '')}" class="${inputCls}" /></label>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (activeEditorTab === 'achievements') {
+        body.innerHTML = `
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-slate-500">共 ${siteData.achievements.length} 条成果记录</span>
+            <button id="addAchBtn" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-medium transition">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i> 新增成果
+            </button>
+          </div>
+          <div class="space-y-4">
+            ${siteData.achievements.map((ach, idx) => `
+              <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-4 space-y-3 bg-slate-50/70 dark:bg-slate-950/50">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono font-semibold text-sky-600 dark:text-sky-400">成果 #${idx + 1}</span>
+                  <button type="button" data-del-ach="${escapeHtml(ach.id)}" class="text-xs text-rose-500 hover:text-rose-600 font-medium">删除</button>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <label class="${labelCls}">类型（论文/专利/竞赛）<input data-ach-id="${escapeHtml(ach.id)}" data-ach-field="type" value="${escapeHtml(ach.type)}" class="${inputCls}" /></label>
+                  <label class="${labelCls}">年份<input data-ach-id="${escapeHtml(ach.id)}" data-ach-field="year" value="${escapeHtml(ach.year)}" class="${inputCls}" /></label>
+                </div>
+                <label class="${labelCls}">标题<input data-ach-id="${escapeHtml(ach.id)}" data-ach-field="title" value="${escapeHtml(ach.title)}" class="${inputCls}" /></label>
+                <label class="${labelCls}">作者 / 担任角色<input data-ach-id="${escapeHtml(ach.id)}" data-ach-field="authors" value="${escapeHtml(ach.authors)}" class="${inputCls}" /></label>
+                <label class="${labelCls}">发表会议 / 期刊 / 颁发机构<input data-ach-id="${escapeHtml(ach.id)}" data-ach-field="venue" value="${escapeHtml(ach.venue)}" class="${inputCls}" /></label>
+                <div class="grid grid-cols-2 gap-3">
+                  <label class="${labelCls}">原文 / PDF 链接<input data-ach-id="${escapeHtml(ach.id)}" data-ach-field="paperUrl" value="${escapeHtml(ach.paperUrl || '')}" class="${inputCls}" /></label>
+                  <label class="${labelCls}">代码仓库链接<input data-ach-id="${escapeHtml(ach.id)}" data-ach-field="codeUrl" value="${escapeHtml(ach.codeUrl || '')}" class="${inputCls}" /></label>
+                </div>
+                <label class="${labelCls}">BibTeX（可选，填了会显示复制按钮）<textarea rows="3" data-ach-id="${escapeHtml(ach.id)}" data-ach-field="bibtex" class="${inputCls} font-mono text-xs">${escapeHtml(ach.bibtex || '')}</textarea></label>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (activeEditorTab === 'about') {
+        body.innerHTML = `
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-600 dark:text-slate-300">教育与工程经历</span>
+              <button id="addExpBtn" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-medium transition">
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i> 新增经历
+              </button>
+            </div>
+            ${siteData.experiences.map((exp, idx) => `
+              <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-4 space-y-2.5 bg-slate-50/70 dark:bg-slate-950/50">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono text-sky-600 dark:text-sky-400">经历 #${idx + 1}</span>
+                  <button type="button" data-del-exp="${escapeHtml(exp.id)}" class="text-xs text-rose-500 hover:text-rose-600 font-medium">删除</button>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <label class="${labelCls}">时间段<input data-exp-id="${escapeHtml(exp.id)}" data-exp-field="period" value="${escapeHtml(exp.period)}" class="${inputCls}" /></label>
+                  <label class="${labelCls}">单位 / 学校<input data-exp-id="${escapeHtml(exp.id)}" data-exp-field="org" value="${escapeHtml(exp.org)}" class="${inputCls}" /></label>
+                </div>
+                <label class="${labelCls}">职位 / 学位<input data-exp-id="${escapeHtml(exp.id)}" data-exp-field="title" value="${escapeHtml(exp.title)}" class="${inputCls}" /></label>
+                <label class="${labelCls}">简述<textarea rows="2" data-exp-id="${escapeHtml(exp.id)}" data-exp-field="detail" class="${inputCls}">${escapeHtml(exp.detail)}</textarea></label>
+              </div>
+            `).join('')}
+
+            <div class="pt-3 border-t border-slate-200 dark:border-slate-800 space-y-3">
+              <span class="text-xs font-semibold text-slate-600 dark:text-slate-300 block">机器人技能栈（各项用英文逗号分隔）</span>
+              ${siteData.skills.map((sk, idx) => `
+                <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5 space-y-2 bg-slate-50/70 dark:bg-slate-950/50">
+                  <label class="${labelCls}">分组名称<input data-skill-idx="${idx}" data-skill-field="group" value="${escapeHtml(sk.group)}" class="${inputCls}" /></label>
+                  <label class="${labelCls}">技能列表<input data-skill-idx="${idx}" data-skill-field="items" value="${escapeHtml((sk.items || []).join(', '))}" class="${inputCls}" /></label>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function openEditor(tabName) {
+      if (tabName) activeEditorTab = tabName;
+      confirmResetArmed = false;
+      document.getElementById('resetDataBtn').textContent = '重置默认框架';
+      renderEditor();
+      document.getElementById('editorBackdrop').classList.remove('hidden');
+    }
+
+    function closeEditor() {
+      document.getElementById('editorBackdrop').classList.add('hidden');
+    }
+
+    /* 导出为可直接部署的独立 index.html */
+    function exportCustomizedHtml() {
+      const cloned = document.documentElement.cloneNode(true);
+      cloned.querySelectorAll('[data-bard-client-injected="true"]').forEach(el => el.remove());
+      const clonedEditor = cloned.querySelector('#editorBackdrop');
+      if (clonedEditor) clonedEditor.classList.add('hidden');
+      const clonedModal = cloned.querySelector('#projectModal');
+      if (clonedModal) clonedModal.classList.add('hidden');
+      const currentHtml = '<!DOCTYPE html>\n' + cloned.outerHTML;
+      const serialized = JSON.stringify(siteData, null, 2).replace(/<\/script>/gi, '<\\/script>');
+      const markerStart = 'const DEFAULT_SITE_DATA = ';
+      const markerEnd = ';\n\n    const STORAGE_KEY';
+      const startIdx = currentHtml.indexOf(markerStart);
+      const endIdx = currentHtml.indexOf(markerEnd);
+      let finalHtml = currentHtml;
+      if (startIdx !== -1 && endIdx !== -1 && endIdx > startIdx) {
+        finalHtml = currentHtml.slice(0, startIdx) + markerStart + serialized + currentHtml.slice(endIdx);
+      }
+      const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast('已导出 index.html，可直接上传到 GitHub Pages 或 Vercel');
+    }
+
+    /* 主题切换 */
+    function initTheme() {
+      let saved = null;
+      try {
+        saved = localStorage.getItem(THEME_KEY);
+      } catch (e) {}
+      const isDark = saved ? saved === 'dark' : false;
+      applyTheme(isDark);
+    }
+
+    function applyTheme(isDark) {
+      document.documentElement.classList.toggle('dark', isDark);
+      const icon = document.getElementById('themeIcon');
+      if (icon) {
+        icon.setAttribute('data-lucide', isDark ? 'sun' : 'moon');
+      }
+      try {
+        localStorage.setItem(THEME_KEY, isDark ? 'dark' : 'light');
+      } catch (e) {}
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    /* 事件绑定 */
+    document.getElementById('themeToggleBtn').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.contains('dark');
+      applyTheme(!isDark);
+    });
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileNav').classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('mobileNav').classList.add('hidden');
+      });
+    });
+
+    document.getElementById('openEditorBtn').addEventListener('click', () => openEditor('profile'));
+    document.getElementById('closeEditorBtn').addEventListener('click', closeEditor);
+    document.getElementById('editorBackdrop').addEventListener('click', (e) => {
+      if (e.target.id === 'editorBackdrop') closeEditor();
+    });
+
+    document.getElementById('closeProjectModalBtn').addEventListener('click', closeProjectModal);
+    document.getElementById('projectModal').addEventListener('click', (e) => {
+      if (e.target.id === 'projectModal') closeProjectModal();
+    });
+
+    document.getElementById('heroCvBtn').addEventListener('click', () => {
+      const cv = (siteData.profile.cvUrl || '').trim();
+      if (cv) {
+        window.open(cv, '_blank', 'noopener,noreferrer');
+      } else {
+        showToast('尚未填写简历链接，已为你打开基本信息编辑页');
+        openEditor('profile');
+      }
+    });
+
+    document.getElementById('copyEmailBtn').addEventListener('click', () => {
+      copyText(siteData.profile.email || 'your.email@example.com', '邮箱地址已复制到剪贴板');
+    });
+
+    document.getElementById('exportHtmlBtn').addEventListener('click', exportCustomizedHtml);
+    document.getElementById('exportFromFooterBtn').addEventListener('click', exportCustomizedHtml);
+
+    document.getElementById('resetDataBtn').addEventListener('click', () => {
+      if (!confirmResetArmed) {
+        confirmResetArmed = true;
+        document.getElementById('resetDataBtn').textContent = '再次点击确认重置';
+        showToast('再次点击按钮将恢复为默认框架内容');
+        return;
+      }
+      siteData = deepClone(DEFAULT_SITE_DATA);
+      saveSiteData();
+      confirmResetArmed = false;
+      document.getElementById('resetDataBtn').textContent = '重置默认框架';
+      renderAll();
+      renderEditor();
+      showToast('已恢复默认框架模板');
+    });
+
+    // 委托事件：筛选、打开项目详情、复制 BibTeX、社交占位提示
+    document.addEventListener('click', (e) => {
+      const projFilter = e.target.closest('[data-project-filter]');
+      if (projFilter) {
+        activeProjectCategory = projFilter.dataset.projectFilter;
+        renderProjects();
+        if (window.lucide) window.lucide.createIcons();
+        return;
+      }
+
+      const achFilter = e.target.closest('[data-ach-filter]');
+      if (achFilter) {
+        activeAchievementType = achFilter.dataset.achFilter;
+        renderAchievements();
+        return;
+      }
+
+      const openProj = e.target.closest('[data-open-project]');
+      if (openProj) {
+        openProjectModal(openProj.dataset.openProject);
+        return;
+      }
+
+      const bibBtn = e.target.closest('[data-copy-bib]');
+      if (bibBtn) {
+        const ach = siteData.achievements.find(a => a.id === bibBtn.dataset.copyBib);
+        if (ach && ach.bibtex) copyText(ach.bibtex, 'BibTeX 引用已复制');
+        return;
+      }
+
+      const missingLink = e.target.closest('[data-missing-link]');
+      if (missingLink) {
+        showToast(`尚未填写 ${missingLink.dataset.missingLink} 链接，可在编辑面板补充`);
+        openEditor('profile');
+        return;
+      }
+
+      const jumpProj = e.target.closest('[data-jump-edit-proj]');
+      if (jumpProj) {
+        closeProjectModal();
+        openEditor('projects');
+        return;
+      }
+
+      const tabBtn = e.target.closest('[data-editor-tab]');
+      if (tabBtn) {
+        activeEditorTab = tabBtn.dataset.editorTab;
+        renderEditor();
+        return;
+      }
+
+      if (e.target.closest('#addProjectBtn')) {
+        siteData.projects.unshift({
+          id: 'proj-' + Date.now(),
+          title: '[新项目名称]',
+          category: '运动控制',
+          year: String(new Date().getFullYear()),
+          metric: '关键指标占位',
+          summary: '用 1–2 句话介绍这个项目的核心亮点。',
+          mediaType: 'schematic-quadruped',
+          mediaUrl: '',
+          problem: '项目背景与痛点。',
+          solution: '算法或硬件架构方案。',
+          myRole: '你个人负责的核心模块。',
+          results: '量化指标与测试结果。',
+          tags: ['ROS 2', 'C++'],
+          codeUrl: '',
+          videoUrl: '',
+          paperUrl: ''
+        });
+        saveSiteData();
+        renderAll();
+        renderEditor();
+        showToast('已新增一个项目卡片');
+        return;
+      }
+
+      const delProj = e.target.closest('[data-del-project]');
+      if (delProj) {
+        siteData.projects = siteData.projects.filter(p => p.id !== delProj.dataset.delProject);
+        saveSiteData();
+        renderAll();
+        renderEditor();
+        showToast('已删除该项目');
+        return;
+      }
+
+      if (e.target.closest('#addAchBtn')) {
+        siteData.achievements.unshift({
+          id: 'ach-' + Date.now(),
+          type: '论文',
+          year: String(new Date().getFullYear()),
+          title: '[新成果标题]',
+          authors: '陈厚丞',
+          venue: '会议 / 期刊 / 机构名称',
+          paperUrl: '',
+          codeUrl: '',
+          bibtex: ''
+        });
+        saveSiteData();
+        renderAll();
+        renderEditor();
+        showToast('已新增一条成果记录');
+        return;
+      }
+
+      const delAch = e.target.closest('[data-del-ach]');
+      if (delAch) {
+        siteData.achievements = siteData.achievements.filter(a => a.id !== delAch.dataset.delAch);
+        saveSiteData();
+        renderAll();
+        renderEditor();
+        showToast('已删除该成果');
+        return;
+      }
+
+      if (e.target.closest('#addExpBtn')) {
+        siteData.experiences.unshift({
+          id: 'exp-' + Date.now(),
+          period: '2025.01 – 至今',
+          title: '[新岗位 / 学位名称]',
+          org: '[机构或学校名称]',
+          detail: '简述主要工作或研究内容。'
+        });
+        saveSiteData();
+        renderAll();
+        renderEditor();
+        showToast('已新增一条经历');
+        return;
+      }
+
+      const delExp = e.target.closest('[data-del-exp]');
+      if (delExp) {
+        siteData.experiences = siteData.experiences.filter(x => x.id !== delExp.dataset.delExp);
+        saveSiteData();
+        renderAll();
+        renderEditor();
+        showToast('已删除该经历');
+        return;
+      }
+    });
+
+    // 编辑器表单实时同步
+    document.getElementById('editorBody').addEventListener('input', (e) => {
+      const t = e.target;
+      if (t.dataset.profileField) {
+        siteData.profile[t.dataset.profileField] = t.value;
+      } else if (t.dataset.profileTags) {
+        siteData.profile.focusTags = t.value.split(/[,，]/).map(s => s.trim()).filter(Boolean);
+      } else if (t.dataset.socialField) {
+        siteData.profile.socials[t.dataset.socialField] = t.value;
+      } else if (t.dataset.statIdx !== undefined && t.dataset.statField) {
+        const st = siteData.profile.stats && siteData.profile.stats[Number(t.dataset.statIdx)];
+        if (st) st[t.dataset.statField] = t.value;
+      } else if (t.dataset.projId) {
+        const proj = siteData.projects.find(p => p.id === t.dataset.projId);
+        if (proj) {
+          if (t.dataset.projTags) {
+            proj.tags = t.value.split(/[,，]/).map(s => s.trim()).filter(Boolean);
+          } else if (t.dataset.projField) {
+            proj[t.dataset.projField] = t.value;
+          }
+        }
+      } else if (t.dataset.achId && t.dataset.achField) {
+        const ach = siteData.achievements.find(a => a.id === t.dataset.achId);
+        if (ach) ach[t.dataset.achField] = t.value;
+      } else if (t.dataset.expId && t.dataset.expField) {
+        const exp = siteData.experiences.find(x => x.id === t.dataset.expId);
+        if (exp) exp[t.dataset.expField] = t.value;
+      } else if (t.dataset.skillIdx !== undefined && t.dataset.skillField) {
+        const sk = siteData.skills[Number(t.dataset.skillIdx)];
+        if (sk) {
+          if (t.dataset.skillField === 'items') {
+            sk.items = t.value.split(/[,，]/).map(s => s.trim()).filter(Boolean);
+          } else {
+            sk[t.dataset.skillField] = t.value;
+          }
+        }
+      }
+      saveSiteData();
+      renderAll();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeProjectModal();
+        closeEditor();
+      }
+    });
+
+    initTheme();
+    renderAll();
+  </script>
+
+</body></html>
