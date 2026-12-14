@@ -262,25 +262,25 @@ I am Houcheng Chen, currently conducting robotics research and engineering at th
 
         <article data-open-project="proj-3" class="group cursor-pointer rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-xs hover:shadow-md hover:border-sky-400/80 dark:hover:border-sky-500/60 transition flex flex-col">
           <div class="relative aspect-video bg-slate-100 dark:bg-slate-950 overflow-hidden border-b border-slate-200/70 dark:border-slate-800">
-            <img src="./assets/project-3/real-cover.jpg" alt="单臂眼在手主动视角修正与悬停自参考闭环抓取" class="w-full h-full object-cover">
+            <img src="./assets/project-3/real-cover.jpg" alt="单臂眼在手外参漂移与目标深度失效下的一致性门控抓取" class="w-full h-full object-cover">
             <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-md text-[11px] font-medium bg-white/90 dark:bg-slate-950/85 text-slate-700 dark:text-slate-200 backdrop-blur border border-slate-200/70 dark:border-slate-700/70">
               视觉伺服与抓取 · 2026
             </span>
           </div>
           <div class="p-5 flex-1 flex flex-col">
             <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 transition">
-              单臂眼在手主动视角修正与悬停自参考闭环抓取
+              单臂眼在手外参漂移与目标深度失效下的一致性门控抓取
             </h3>
             <p class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 line-clamp-2 leading-relaxed">
-              面向 AgileX Piper 单臂＋眼在手 Gemini 2，构建三层解耦 Sim-to-Real 主动视角抓取系统：以关节/视野约束小角度 NBV 与悬停纯 RGB 自参考闭环（RSE），攻克强光深度空洞、遮挡与近距盲区。
+              面向 AgileX Piper 单臂＋腕部 Gemini 2，构建一致性门控三路径眼在手抓取框架，攻克 0°–170° 外参漂移/物理重装与透明/镜面目标深度失效的复合故障。
             </p>
             <div class="mt-3 inline-flex items-center gap-1.5 text-xs font-mono text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200/70 dark:border-emerald-800/60 px-2.5 py-1 rounded-lg self-start">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="gauge" class="lucide lucide-gauge w-3.5 h-3.5 shrink-0"><path d="m12 14 4-4"></path><path d="M3.34 19a10 10 0 1 1 17.32 0"></path></svg>
-              <span>高难仿真 97.4% (可达) · 真机悬停闭环 0.39–0.84 mm</span>
+              <span>严重重装+无深度 100% (50/50, 4.4 mm) · 真机 0°–134° 32/33 (97.0%)</span>
             </div>
             <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2 mt-auto">
               <div class="flex flex-wrap gap-1.5">
-                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">AgileX Piper</span><span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Orbbec Gemini 2</span><span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">主动视角 NBV</span><span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">悬停纯 RGB RSE</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">AgileX Piper</span><span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">一致性门控三路径</span><span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">悬停纯 RGB RSE</span><span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Park-Martin + Huber-LM</span>
               </div>
               <span class="text-xs font-medium text-sky-600 dark:text-sky-400 shrink-0 inline-flex items-center gap-0.5">
                 详情 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right w-3.5 h-3.5"><path d="m9 18 6-6-6-6"></path></svg>
@@ -663,57 +663,53 @@ I am Houcheng Chen, currently conducting robotics research and engineering at th
     },
     {
       "id": "proj-3",
-      "title": "单臂眼在手主动视角修正与悬停自参考闭环抓取",
+      "title": "单臂眼在手外参漂移与目标深度失效下的一致性门控抓取",
       "category": "视觉伺服与抓取",
       "year": "2026",
-      "metric": "高难仿真 97.4% (可达) · 真机悬停闭环 0.39–0.84 mm",
-      "summary": "面向 AgileX Piper 单臂＋眼在手 Gemini 2，构建三层解耦 Sim-to-Real 主动视角抓取系统：以关节/视野约束小角度 NBV 与悬停纯 RGB 自参考闭环（RSE），攻克强光深度空洞、遮挡与近距盲区。",
+      "metric": "严重重装+无深度 100% (50/50, 4.4 mm) · 真机 0°–134° 32/33 (97.0%)",
+      "summary": "面向 AgileX Piper 单臂＋腕部 Gemini 2，构建一致性门控三路径眼在手抓取框架（Path A 快抓 / Path B 无深度悬停 RSE / Path C 四姿态全局外参恢复与双参数动态重投影），攻克 0°–170° 外参漂移/物理重装与透明/镜面目标深度失效的复合故障。",
       "mediaType": "image",
       "mediaUrl": "./assets/project-3/real-cover.jpg",
       "mediaFit": "cover",
-      "coverRevision": "piper-active-grasp-cover-v1",
+      "coverRevision": "piper-active-grasp-cover-v2",
       "modalVideo": true,
-      "galleryTitle": "真机闭环实拍与仿真消融图",
-      "problem": "单臂眼在手（Eye-in-Hand）抓取面临三重现实瓶颈：静态单视角易受前景遮挡且难以估计非对称目标朝向；真实实验室强阳光直射与桌面反光常导致结构光 RGB-D 深度大面积空洞；而腕部相机在接近桌面（< 100 mm）时进入深度盲区，传统依赖手眼外参开环下探极易因 10–25 mm 累积误差而抓偏。\n\n本项目面向 AgileX Piper 6-DOF 机械臂与腕部 Orbbec Gemini 2 相机，研究从 MuJoCo 离线高难消融仿真到真实机械臂落地的全链路主动视角修正与近距纯 RGB 自参考闭环抓取方案。",
-      "solution": "系统采用硬件无关的三层解耦架构（core 核心算法层 + sim MuJoCo 仿真层 + real Piper/Gemini 2 真机层），仿真与真机复用同一套感知、规划与闭环核心：\n\n1）强光鲁棒感知与小角度互补 NBV：首视角融合 RGB-D 观测，若强光引发深度失效则自动无缝切至 RGB 射线-桌面相交粗定位，跳过盲目备选扫描；随后在 Piper j5（±67°）关节限位、视野安全区与夹爪手指避让约束下，在线筛选单步变动 ≤ 28° 的小角度互补视角，经各向异性协方差 3D 融合与 4-DoF PCA 提取目标位置与开爪偏航角。\n\n2）悬停 +80 mm 纯 RGB 自参考闭环（RSE）：落抓前在目标正上方悬停，脱离易失效的深度图与外参绝对值，以 2-Nudge 实测经验雅可比（X/Y 方向误差 0.9°/0.3°）与自标定指尖像素参考点（uv_ref）构建纯 RGB 闭环，1–2 步内将 22–26 mm 级初定位残差收敛至亚毫米级。\n\n3）真机安全执行护栏：全流程执行 38°/s 峰值限速、60 点五次多项式插值（全程预检指尖离桌 ≥ 6 mm）、50 Hz 非阻塞位姿保持以及收尾强制退避回直立零位（误差 < 1.5°）后再下使能。",
-      "myRole": "从零设计并实现三层解耦的 piper_active_grasp 系统架构与离线回归测试套件，在 MuJoCo 中搭建 384 次配对消融基准（标准小黄鸭 T1–T4 与高难细长体/重遮挡/悬垂/紧堆叠 H1–H4）。\n\n主导真机手眼标定审计与 640×480 无损标定恢复（RMS 1.17 mm），解决强阳光深度空洞、夹爪空中假深度干扰与 RGB-D 帧抖动问题，并设计 8 秒定点非阻塞悬停 RSE 自标定流程（calibrate_hover_rse.py）。\n\n完成 Ubuntu 22.04（can0 1 Mbps + Piper SDK V2）与 Windows 宿主机 Gemini 2 流式采集桥接联调，将单次真机抓取周期由初版 58.7 s 优化压缩至 21.3–29.9 s。",
-      "results": "MuJoCo 384 次配对消融（B1–B4 同随机种子对照）：标准鸭基准（N=192）B4_Ours 综合成功率 95.8%（B1 单视角 81.2% / B2 固定悬停 93.8% / B3 固定多视角 75.0%），XY 误差 7.7 mm、Yaw 误差 3.4°；高难细长体与重度遮挡基准（N=192）B4_Ours 综合成功率 79.2%，物理可达样本达 97.4%（对比 B1 18.8% / B2 25.0% / B3 58.3%），XY 误差降至 5.1 mm、Yaw 误差降至 2.3°。\n\nAgileX Piper + Gemini 2 强阳光实机闭环验证：流程精简至 2 视角（0 次盲目遮挡恢复，最大单步关节变动 24.1°–26.3°）；悬停 +80 mm 纯 RGB RSE 闭环将 22.7–26.0 mm 初始偏差收敛至 0.39 mm / 1.0 px（悬停空跑，21.27 s）与 0.84 mm / 2.3 px（完整抓放，指距 27.0 mm 居中稳抓，含放回与回零共 29.87 s），较初版 58.67 s 提速约 49%，最终回直立零位误差仅 0.02°–0.05°。",
+      "galleryTitle": "三路径架构、仿真机理验证与 0°–134° 真机实拍",
+      "problem": "长期部署的眼在手（Eye-in-Hand）抓取在手眼外参漂移（从几度松动到 >130° 严重物理重装）与透明/镜面目标深度失效同时发生时会严重退化：无条件在线手眼标定易在 RGB-D 噪声与运动学公差下破坏原本准确的外参；而无条件视觉伺服在外参准确时浪费大量关节行程，一旦相机旋转失配越过收缩边界便会指数发散，或因参考像素偏移而稳稳抓偏。\n\n本项目面向 AgileX Piper 6-DOF 机械臂与腕部 Orbbec Gemini 2 相机，系统解决了“外参恢复与无目标深度抓取控制如何耦合”这一核心问题（对应 IEEE RA-L 论文主线）。",
+      "solution": "提出统一的一致性门控三路径闭环架构，将外参恢复与无目标深度悬停 RGB 伺服（Hover RSE）从数学机理到系统门控彻底打通：\n\n1）局部悬停平面伺服的收敛性与平衡点偏心解耦分析：在 +80 mm 悬停平面下，严格区分“能否收敛”与“收敛到哪里”——2×2 悬停雅可比 J_hover 的面内旋转失配决定收缩边界（γ=0.85、η=1 时 |Δφ| < arccos(γη/2) ≈ 64.8°；≥90° 无条件发散），而残余外参平移与倾角导致的参考像素 u_ref 偏移决定稳态抓取偏心（Δp_xy^eq ≈ P_xy(δt + δθ_e × v_0)，平移误差几乎 1:1 透传为抓取偏差）。\n\n2）恢复外参后同步重构无目标深度抓取控制几何（Path C）：利用完整静态背景深度执行四姿态原地三轴微旋（E1–E4，满秩 6-DoF 可观性）、闭式 Park-Martin AX=XB（[0°, 178°] 全局初始化）与支架锚定协方差白化 Huber-LM（含 S(N) 平移先验防共面光轴漂移），恢复外参后同步解析重投影参考像素 u_ref 与悬停雅可比 J_hover，重新建立无目标深度抓取控制。\n\n3）两视角静态一致性门控与有限步预算三路径分流：仅凭常规抓取前两视角的双向重投影误差（e_cons^px，含 RGB DLT 回退）与三维点差（e_cons^mm，同时捕获真机 83–127 mm 镜面假深度陷阱），实现外参可信时 2 视角直抓（Path A，较固定 NBV 省 67% 行程）、中等漂移或光学深度失效时冻结外参走纯 RGB 悬停伺服（Path B）、达到 60 px 经验提前恢复阈值时触发全局恢复（Path C，无背景深度则安全中止）。",
+      "myRole": "独立完成数学机理推导、三层解耦 Sim-to-Real 代码框架（core 核心算法 + sim MuJoCo 仿真 + real Piper/Gemini 2 真机）与全套统计验证。\n\n在 MuJoCo 中基于同随机种子（CRN）与统一针孔内参构建 1,335 局核心套件 + 490 局定向微对照（含 5 档边界拐点与 40–80 px 阈值扫描、同鸭特征对照、S(N) 光轴平移消融、70 组 3 帧 DLT 诊断、150 局 Broyden UVS 无标定视觉伺服三层对照，以及 450+24 局悬停终止容差审计）。\n\n完成 AgileX Piper + Orbbec Gemini 2 + YOLOE-11s-seg（~33 ms/帧）冻结代码真机验证，覆盖 0° 标定、6°/18 mm 漂移、~13° 物理拧转、~134° 严重物理重装以及 0% 深度玻璃球/镜面钢球共 43 局正式实验，并剪辑制作配套演示视频。",
+      "results": "MuJoCo 1,335 局核心套件 + 490 局定向微对照：\n• 效率与防误写（S1–S4，320 局）：Path A 较固定 NBV 省 67% 关节行程、较恒跑 RSE 省 39%；S2 中等漂移 20/20 (100%, p=0.0005 vs. SingleView)，S4 全图 NaN 深度 19/20 (95%, p=0.0039 vs. NoRSE)。\n• 盲态因果链与边界扫描（200 + 200 局）：0°–170° 盲测 200/200 选路一致，Path C 120/120 通过并将 Δφ 压至 0.11°–0.18°；4 步预算边界测试验证 50–60 px 过渡带（52° 下 85% vs. 30%, p=0.0034；60° 下 85% vs. 5%, p=3.1e-5）。\n• 严重重装（90°–170°）+ 100% 目标深度缺失（500 + 150 局）：同步重投影 (u_ref, J_hover) 将平移残差由 18.0 mm 压至 3.1–4.8 mm，小黄鸭成功率由 4% 提升至 85%（p=8.3e-25），紧间隙 Ø56 mm 球体（单侧 7 mm）由 12% 提升至 50/50（100%，中位 TCP 误差 4.4 mm，p=1.1e-13）；同种子 150 局 Broyden UVS 对照中，无外参恢复 0/50，即便白送 22 mm 近距初值并在 41 局将雅可比失配压至 11.0°，仍因旧 u_ref 偏移 221.8 px 导致已探测局 0/41 (0%, TCP 62.4 mm)。\n\nAgileX Piper 真机 43 局正式实验（33 Ours + 10 SingleView 对照）：总成功率 32/33（97.0%，95% CI: 84.7–99.5%）vs. SingleView 2/10（20.0%）；真机 0/33 误外参更新，23 局收敛 RSE 均值 0.83 mm（0.07–1.48 mm），含 Stage 0 鸭 4/4 + 网球 5/5、Stage 1 6°/18mm 5/5、Stage 2 ~13° 物理拧转 5/5、Stage 3 ~134° 严重物理重装 3/3、0% 深度玻璃球 5/5 与镜面钢球 5/6（捕获 83–114 mm 反光假深度）。",
       "tags": [
         "AgileX Piper",
         "Orbbec Gemini 2",
-        "主动视角 NBV",
+        "一致性门控三路径",
         "悬停纯 RGB RSE",
-        "MuJoCo 消融仿真",
-        "Sim-to-Real",
-        "强光鲁棒感知",
-        "安全互锁"
+        "Park-Martin AX=XB",
+        "Huber-LM",
+        "YOLOE-11s-seg",
+        "MuJoCo CRN 消融"
       ],
       "codeUrl": "https://github.com/chenhoucheng/piper-active-grasp",
       "videoUrl": "./assets/project-3/real-grasp-demo.mp4",
       "paperUrl": "",
       "gallery": [
         {
+          "url": "./assets/project-3/framework-overview.png",
+          "caption": "一致性门控三路径眼在手抓取框架总览：基于前两视角静态场景一致性（e_cons^px, e_cons^mm）自动分流至 Path A（2 视角快抓，省 67% 行程）、Path B（无深度纯 RGB 悬停 RSE）或 Path C（四姿态全局外参恢复 + 动态重投影 u_ref 与 J_hover）"
+        },
+        {
+          "url": "./assets/project-3/sim-mechanism-remount.png",
+          "caption": "MuJoCo 机理验证与大偏角压测四联图：（a）悬停 RSE 收缩理论与实测严丝合缝（64.8° 发散墙）；（b）200 局盲态因果链 200/200 选路一致；（c）280 局大偏角消融叠加真机 ~134°；（d）500 局严重重装+100% 目标深度缺失联合压测，小黄鸭 4%→85%，紧间隙 Ø56 mm 球体 12%→100%（50/50，4.4 mm TCP）"
+        },
+        {
+          "url": "./assets/project-3/real-snapshots-6grid.png",
+          "caption": "AgileX Piper 真机四级漂移阶梯与无深度抓球六宫格实拍：覆盖 6°/18 mm 漂移（B1 抓空 vs. Ours 5/5）、0% 深度透明玻璃球（5/5）、镜面不锈钢球（5/6 拦截反光假深度）、~13° 物理支架拧转（5/5）及 ~134° 严重物理重装恢复（3/3）"
+        },
+        {
           "url": "./assets/project-3/real-rse-convergence.jpg",
-          "caption": "真机悬停 +80 mm 纯 RGB 自参考闭环（RSE）三步实拍：初始偏差 26.0 mm (70.6 px) → 经验雅可比单步修正 3.2 mm (8.6 px) → 亚毫米闭环锁定 0.8 mm (2.3 px)"
-        },
-        {
-          "url": "./assets/project-3/real-nbv-rgbd.jpg",
-          "caption": "强阳光直射桌面下的小角度互补视角实拍（d=330 mm, β=38°）：左图 RGB 避开夹爪清晰锁定目标，右图深度图大面积空洞，印证 RGB 射线粗定位与悬停纯 RGB 闭环的价值"
-        },
-        {
-          "url": "./assets/project-3/sim-success-rate.png",
-          "caption": "MuJoCo 高难细长体与重度遮挡消融实验（N=192）：B4_Ours 在四类场景综合成功率 79.2%（可达样本 97.4%），显著领先单视角与固定多视角基线"
-        },
-        {
-          "url": "./assets/project-3/sim-error-boxplots.png",
-          "caption": "四组策略定位与朝向精度箱线图（N=192）：B4_Ours 将 XY 均值误差压低至 5.1 mm，Yaw 朝向均值误差由 46.8° 降至 2.3°"
-        },
-        {
-          "url": "./assets/project-3/sim-failure-breakdown.png",
-          "caption": "四组策略 48 次高难测试结果与失败归因分布：B4_Ours 基本消除位置偏离与朝向错位失败，剩余案例主要受限于物理不可达约束"
+          "caption": "真机悬停 +80 mm 纯 RGB 自参考闭环（RSE）三步收敛实拍：无需目标深度，2–3 步内将厘米级初定位残差收敛至亚毫米级（23 局真机均值 0.83 mm）"
         }
       ],
-      "revision": "piper-active-grasp-v2"
+      "revision": "piper-active-grasp-v3"
     },
     {
       "id": "proj-4",
